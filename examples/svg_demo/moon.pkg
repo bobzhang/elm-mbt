@@ -1,0 +1,15 @@
+import {
+  "elm-mbt/virtual_dom",
+  "elm-mbt/svg",
+  "elm-mbt/svg/attributes" @sa,
+  "elm-mbt/svg/events" @se,
+  "elm-mbt/svg/keyed",
+  "elm-mbt/svg/lazy",
+  "moonbit-community/rabbita",
+  "moonbit-community/rabbita/html",
+  "moonbit-community/rabbita/cmd",
+}
+
+supported_targets = "js"
+
+pkgtype(kind: "executable")

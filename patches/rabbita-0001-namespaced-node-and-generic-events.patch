@@ -1,0 +1,105 @@
+diff --git a/rabbita/html/attrs.mbt b/rabbita/html/attrs.mbt
+index 7fbfd76..39301e2 100644
+--- a/rabbita/html/attrs.mbt
++++ b/rabbita/html/attrs.mbt
+@@ -65,7 +65,7 @@ pub fn Attrs::attribute(self : Attrs, key : String, value : String) -> Attrs {
+ /// the HTML attribute is not (`readOnly`, not `readonly`): the element is
+ /// assigned `element[key]`, and a misspelled key only creates a field the
+ /// browser ignores.
+-fn Attrs::property(self : Attrs, key : String, value : Variant) -> Attrs {
++pub fn Attrs::property(self : Attrs, key : String, value : Variant) -> Attrs {
+   self.0.props[key] = value
+   self
+ }
+@@ -77,6 +77,22 @@ pub fn Attrs::style(self : Attrs, key : String, value : String) -> Attrs {
+   self
+ }
+ 
++///|
++/// Listen to any DOM event by name.
++///
++/// The handler receives the raw DOM event (`Unit` on non-JS targets, where
++/// handlers never fire) and returns the command to run; return `@cmd.none`
++/// to ignore the event. Call `stop_propagation` / `prevent_default` on the
++/// event inside the handler when needed. Handlers registered for the same
++/// event run in registration order.
++pub fn Attrs::on(
++  self : Attrs,
++  event : String,
++  handler : (Event) -> Cmd,
++) -> Attrs {
++  self.handler(event, (event, scheduler) => scheduler.add(handler(event)))
++}
++
+ ///|
+ /// Add an event handler after handlers already registered for the same event.
+ fn Attrs::handler(
+diff --git a/rabbita/html/html.mbt b/rabbita/html/html.mbt
+index 0094390..60c98b3 100644
+--- a/rabbita/html/html.mbt
++++ b/rabbita/html/html.mbt
+@@ -24,14 +24,24 @@ pub fn Html::from_vnode(vdom : @vdom.VNode) -> Html {
+ }
+ 
+ ///|
+-pub fn[C : IsChildren] node(tag : String, attrs : Attrs, children : C) -> Html {
++/// Create an element with an arbitrary tag.
++///
++/// Pass `namespace_uri` to create the element with `createElementNS`, e.g.
++/// `@dom.namespace_svg` for SVG or `"http://www.w3.org/1998/Math/MathML"`
++/// for MathML. Without it the element is created in the HTML namespace.
++pub fn[C : IsChildren] node(
++  tag : String,
++  attrs : Attrs,
++  children : C,
++  namespace_uri? : String,
++) -> Html {
+   let props = attrs.to_props()
+   if props.props.get("innerHTML") is Some(String(raw_html)) {
+     let props = props.copy()
+     props.props.remove("innerHTML")
+-    VNode::elem(tag, props, @vdom.RawHtml(raw_html))
++    VNode::elem(tag, props, @vdom.RawHtml(raw_html), namespace_uri?)
+   } else {
+-    VNode::elem(tag, props, children.to_children())
++    VNode::elem(tag, props, children.to_children(), namespace_uri?)
+   }
+ }
+ 
+diff --git a/rabbita/html/pkg.generated.mbti b/rabbita/html/pkg.generated.mbti
+index 1ee9620..d07250d 100644
+--- a/rabbita/html/pkg.generated.mbti
++++ b/rabbita/html/pkg.generated.mbti
+@@ -6,6 +6,7 @@ import {
+   "moonbit-community/rabbita/common",
+   "moonbit-community/rabbita/dom",
+   "moonbit-community/rabbita/internal/vdom",
++  "moonbit-community/rabbita/variant",
+   "moonbitlang/core/immut/vector",
+   "moonbitlang/core/list",
+ }
+@@ -155,7 +156,7 @@ pub fn[C : IsChildren] meter(style? : Array[String], id? : String, class? : Stri
+ 
+ pub fn[C : IsChildren] nav(style? : Array[String], id? : String, class? : String, title? : String, hidden? : Bool, attrs? : Attrs, C) -> Html
+ 
+-pub fn[C : IsChildren] node(String, Attrs, C) -> Html
++pub fn[C : IsChildren] node(String, Attrs, C, namespace_uri? : String) -> Html
+ 
+ pub fn[C : IsChildren] noscript(style? : Array[String], id? : String, class? : String, title? : String, hidden? : Bool, attrs? : Attrs, C) -> Html
+ 
+@@ -415,6 +416,7 @@ pub fn Attrs::muted(Self, Bool) -> Self
+ pub fn Attrs::name(Self, String) -> Self
+ pub fn Attrs::nonce(Self, String) -> Self
+ pub fn Attrs::novalidate(Self, Bool) -> Self
++pub fn Attrs::on(Self, String, (@dom.Event) -> @cmd.Cmd) -> Self
+ pub fn Attrs::on_beforeinput(Self, (@dom.InputEvent) -> @cmd.Cmd) -> Self
+ pub fn Attrs::on_blur(Self, (@dom.FocusEvent) -> @cmd.Cmd) -> Self
+ pub fn Attrs::on_change(Self, (@dom.Event) -> @cmd.Cmd) -> Self
+@@ -463,6 +465,7 @@ pub fn Attrs::playsinline(Self, Bool) -> Self
+ pub fn Attrs::popover(Self, String) -> Self
+ pub fn Attrs::poster(Self, String) -> Self
+ pub fn Attrs::preload(Self, String) -> Self
++pub fn Attrs::property(Self, String, @variant.Variant) -> Self
+ pub fn Attrs::readonly_(Self, Bool) -> Self
+ pub fn Attrs::referrerpolicy(Self, String) -> Self
+ pub fn Attrs::rel(Self, String) -> Self

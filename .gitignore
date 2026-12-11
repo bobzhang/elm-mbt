@@ -1,0 +1,9 @@
+_build/
+.mooncakes/
+target/
+.DS_Store
+
+# reference clones of upstream Elm/MoonBit sources (rabbita is a submodule)
+/.repos/*
+!/.repos/rabbita
+/elm-charts/

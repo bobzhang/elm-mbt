@@ -1,0 +1,216 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/html"
+
+import {
+  "elm-mbt/virtual_dom",
+}
+
+// Values
+pub fn[Msg] a(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] abbr(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] address(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] article(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] aside(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] audio(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] b(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] bdi(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] bdo(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] blockquote(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] br(attrs? : Array[@virtual_dom.Attribute[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] button(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] canvas(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] caption(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] cite(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] code(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] col(attrs? : Array[@virtual_dom.Attribute[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] colgroup(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] datalist(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] dd(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] del(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] details(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] dfn(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] div(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] dl(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] dt(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] em(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] embed(attrs? : Array[@virtual_dom.Attribute[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] fieldset(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] figcaption(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] figure(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] footer(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] form(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] h1(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] h2(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] h3(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] h4(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] h5(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] h6(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] header(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] hr(attrs? : Array[@virtual_dom.Attribute[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] i(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] iframe(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] img(attrs? : Array[@virtual_dom.Attribute[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] input(attrs? : Array[@virtual_dom.Attribute[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] ins(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] kbd(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] label(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] legend(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] li(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] main_(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[A, B] map(@virtual_dom.Node[A], (A) -> B) -> @virtual_dom.Node[B]
+
+pub fn[Msg] mark(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] math(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] menu(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] menuitem(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] meter(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] nav(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] node(String, attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] object(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] ol(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] optgroup(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] option(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] output(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] p(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] param(attrs? : Array[@virtual_dom.Attribute[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] pre(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] progress(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] q(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] rp(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] rt(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] ruby(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] s(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] samp(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] section(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] select(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] small(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] source(attrs? : Array[@virtual_dom.Attribute[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] span(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] strong(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] sub(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] summary(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] sup(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] table(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] tbody(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] td(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] text(String) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] textarea(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] tfoot(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] th(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] thead(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] time(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] tr(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] track(attrs? : Array[@virtual_dom.Attribute[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] u(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] ul(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] var_(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] video(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] wbr(attrs? : Array[@virtual_dom.Attribute[Msg]]) -> @virtual_dom.Node[Msg]
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+pub using @virtual_dom {type Attribute}
+
+pub using @virtual_dom {type Node as Html}
+
+// Traits

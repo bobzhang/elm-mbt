@@ -1,0 +1,31 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/html/lazy"
+
+import {
+  "elm-mbt/virtual_dom",
+}
+
+// Values
+pub fn[A : Hash, Msg] lazy1((A) -> @virtual_dom.Node[Msg], A) -> @virtual_dom.Node[Msg]
+
+pub fn[A : Hash, B : Hash, Msg] lazy2((A, B) -> @virtual_dom.Node[Msg], A, B) -> @virtual_dom.Node[Msg]
+
+pub fn[A : Hash, B : Hash, C : Hash, Msg] lazy3((A, B, C) -> @virtual_dom.Node[Msg], A, B, C) -> @virtual_dom.Node[Msg]
+
+pub fn[A : Hash, B : Hash, C : Hash, D : Hash, Msg] lazy4((A, B, C, D) -> @virtual_dom.Node[Msg], A, B, C, D) -> @virtual_dom.Node[Msg]
+
+pub fn[A : Hash, B : Hash, C : Hash, D : Hash, E : Hash, Msg] lazy5((A, B, C, D, E) -> @virtual_dom.Node[Msg], A, B, C, D, E) -> @virtual_dom.Node[Msg]
+
+pub fn[A : Hash, B : Hash, C : Hash, D : Hash, E : Hash, F : Hash, Msg] lazy6((A, B, C, D, E, F) -> @virtual_dom.Node[Msg], A, B, C, D, E, F) -> @virtual_dom.Node[Msg]
+
+pub fn[A : Hash, B : Hash, C : Hash, D : Hash, E : Hash, F : Hash, G : Hash, Msg] lazy7((A, B, C, D, E, F, G) -> @virtual_dom.Node[Msg], A, B, C, D, E, F, G) -> @virtual_dom.Node[Msg]
+
+pub fn[A : Hash, B : Hash, C : Hash, D : Hash, E : Hash, F : Hash, G : Hash, H : Hash, Msg] lazy8((A, B, C, D, E, F, G, H) -> @virtual_dom.Node[Msg], A, B, C, D, E, F, G, H) -> @virtual_dom.Node[Msg]
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+
+// Traits

@@ -1,0 +1,21 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/html/keyed"
+
+import {
+  "elm-mbt/virtual_dom",
+}
+
+// Values
+pub fn[Msg] node(String, attrs? : Array[@virtual_dom.Attribute[Msg]], Array[(String, @virtual_dom.Node[Msg])]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] ol(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[(String, @virtual_dom.Node[Msg])]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] ul(attrs? : Array[@virtual_dom.Attribute[Msg]], Array[(String, @virtual_dom.Node[Msg])]) -> @virtual_dom.Node[Msg]
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+
+// Traits

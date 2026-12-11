@@ -1,0 +1,188 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/html/attributes"
+
+import {
+  "elm-mbt/virtual_dom",
+  "moonbitlang/core/json",
+}
+
+// Values
+pub fn[Msg] accept(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] accept_charset(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] accesskey(Char) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] action(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] align(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] alt(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] attribute(String, String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] autocomplete(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] autofocus(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] autoplay(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] checked(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] cite(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] class(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] class_list(Array[(String, Bool)]) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] cols(Int32) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] colspan(Int32) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] contenteditable(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] contextmenu(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] controls(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] coords(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] datetime(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] default(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] dir(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] disabled(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] download(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] draggable(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] dropzone(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] enctype(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] for_(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] form(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] headers(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] height(Int32) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] hidden(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] href(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] hreflang(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] id(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] ismap(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] itemprop(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] kind(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] lang(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] list(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] loop_(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] manifest(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[A, B] map(@virtual_dom.Attribute[A], (A) -> B) -> @virtual_dom.Attribute[B]
+
+pub fn[Msg] max(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] maxlength(Int32) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] media(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] method_(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] min(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] minlength(Int32) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] multiple(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] name(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] novalidate(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] pattern(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] ping(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] placeholder(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] poster(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] preload(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] property(String, @json.Json) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] pubdate(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] readonly_(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] rel(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] required(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] reversed(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] rows(Int32) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] rowspan(Int32) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] sandbox(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] scope(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] selected(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] shape(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] size(Int32) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] spellcheck(Bool) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] src(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] srcdoc(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] srclang(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] start(Int32) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] step(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] style(String, String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] tabindex(Int32) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] target(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] title(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] type_(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] usemap(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] value(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] width(Int32) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] wrap(String) -> @virtual_dom.Attribute[Msg]
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+
+// Traits

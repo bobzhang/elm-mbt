@@ -1,0 +1,6 @@
+import {
+  "elm-mbt/virtual_dom",
+  "elm-mbt/svg",
+}
+
+supported_targets = "js+native+wasm"

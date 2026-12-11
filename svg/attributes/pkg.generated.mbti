@@ -1,0 +1,522 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/svg/attributes"
+
+import {
+  "elm-mbt/virtual_dom",
+}
+
+// Values
+pub fn[Msg] accelerate(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] accent_height(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] accumulate(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] additive(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] alignment_baseline(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] allow_reorder(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] alphabetic(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] amplitude(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] arabic_form(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] ascent(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] attribute_name(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] attribute_type(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] auto_reverse(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] azimuth(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] base_frequency(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] base_profile(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] baseline_shift(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] bbox(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] begin(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] bias(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] by(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] calc_mode(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] cap_height(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] class(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] clip(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] clip_path(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] clip_path_units(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] clip_rule(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] color(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] color_interpolation(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] color_interpolation_filters(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] color_profile(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] color_rendering(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] content_script_type(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] content_style_type(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] cursor(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] cx(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] cy(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] d(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] decelerate(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] descent(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] diffuse_constant(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] direction(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] display(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] divisor(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] dominant_baseline(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] dur(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] dx(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] dy(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] edge_mode(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] elevation(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] enable_background(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] end(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] exponent(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] external_resources_required(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] fill(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] fill_opacity(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] fill_rule(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] filter(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] filter_res(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] filter_units(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] flood_color(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] flood_opacity(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] font_family(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] font_size(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] font_size_adjust(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] font_stretch(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] font_style(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] font_variant(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] font_weight(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] format(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] from(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] fx(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] fy(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] g1(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] g2(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] glyph_name(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] glyph_orientation_horizontal(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] glyph_orientation_vertical(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] glyph_ref(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] gradient_transform(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] gradient_units(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] hanging(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] height(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] horiz_adv_x(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] horiz_origin_x(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] horiz_origin_y(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] id(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] ideographic(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] image_rendering(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] in2(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] in_(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] intercept(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] k(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] k1(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] k2(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] k3(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] k4(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] kernel_matrix(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] kernel_unit_length(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] kerning(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] key_points(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] key_splines(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] key_times(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] lang(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] length_adjust(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] letter_spacing(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] lighting_color(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] limiting_cone_angle(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] local_(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] marker_end(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] marker_height(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] marker_mid(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] marker_start(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] marker_units(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] marker_width(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] mask(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] mask_content_units(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] mask_units(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] mathematical(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] max(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] media(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] method_(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] min(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] mode(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] name(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] num_octaves(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] offset(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] opacity(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] operator(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] order(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] orient(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] orientation(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] origin(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] overflow(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] overline_position(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] overline_thickness(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] panose1(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] path(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] path_length(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] pattern_content_units(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] pattern_transform(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] pattern_units(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] point_order(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] pointer_events(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] points(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] points_at_x(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] points_at_y(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] points_at_z(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] preserve_alpha(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] preserve_aspect_ratio(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] primitive_units(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] r(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] radius(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] ref_x(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] ref_y(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] rendering_intent(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] repeat_count(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] repeat_dur(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] required_extensions(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] required_features(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] restart(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] result(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] rotate(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] rx(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] ry(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] scale(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] seed(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] shape_rendering(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] slope(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] spacing(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] specular_constant(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] specular_exponent(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] speed(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] spread_method(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] start_offset(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] std_deviation(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] stemh(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] stemv(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] stitch_tiles(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] stop_color(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] stop_opacity(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] strikethrough_position(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] strikethrough_thickness(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] string(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] stroke(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] stroke_dasharray(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] stroke_dashoffset(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] stroke_linecap(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] stroke_linejoin(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] stroke_miterlimit(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] stroke_opacity(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] stroke_width(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] style(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] surface_scale(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] system_language(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] table_values(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] target(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] target_x(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] target_y(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] text_anchor(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] text_decoration(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] text_length(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] text_rendering(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] title(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] to(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] transform(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] type_(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] u1(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] u2(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] underline_position(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] underline_thickness(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] unicode(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] unicode_bidi(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] unicode_range(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] units_per_em(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] v_alphabetic(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] v_hanging(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] v_ideographic(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] v_mathematical(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] values(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] version(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] vert_adv_y(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] vert_origin_x(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] vert_origin_y(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] view_box(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] view_target(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] visibility(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] width(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] widths(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] word_spacing(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] writing_mode(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] x(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] x1(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] x2(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] x_channel_selector(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] x_height(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] xlink_actuate(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] xlink_arcrole(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] xlink_href(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] xlink_role(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] xlink_show(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] xlink_title(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] xlink_type(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] xml_base(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] xml_lang(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] xml_space(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] y(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] y1(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] y2(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] y_channel_selector(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] z(String) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] zoom_and_pan(String) -> @virtual_dom.Attribute[Msg]
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+pub using @virtual_dom {type Attribute}
+
+// Traits

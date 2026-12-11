@@ -1,0 +1,109 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/virtual_dom"
+
+import {
+  "moonbit-community/rabbita/cmd",
+  "moonbit-community/rabbita/html",
+  "moonbitlang/core/debug",
+  "moonbitlang/core/json",
+}
+
+// Values
+pub fn[Msg] attribute(String, String) -> Attribute[Msg]
+
+pub fn[Msg] attribute_ns(String, String, String) -> Attribute[Msg]
+
+pub fn[Msg] keyed_node(String, Array[Attribute[Msg]], Array[(String, Node[Msg])], namespace_uri? : String) -> Node[Msg]
+
+pub fn[A : Hash, Msg] lazy1((A) -> Node[Msg], A) -> Node[Msg]
+
+pub fn[A : Hash, B : Hash, Msg] lazy2((A, B) -> Node[Msg], A, B) -> Node[Msg]
+
+pub fn[A : Hash, B : Hash, C : Hash, Msg] lazy3((A, B, C) -> Node[Msg], A, B, C) -> Node[Msg]
+
+pub fn[A : Hash, B : Hash, C : Hash, D : Hash, Msg] lazy4((A, B, C, D) -> Node[Msg], A, B, C, D) -> Node[Msg]
+
+pub fn[A : Hash, B : Hash, C : Hash, D : Hash, E : Hash, Msg] lazy5((A, B, C, D, E) -> Node[Msg], A, B, C, D, E) -> Node[Msg]
+
+pub fn[A : Hash, B : Hash, C : Hash, D : Hash, E : Hash, F : Hash, Msg] lazy6((A, B, C, D, E, F) -> Node[Msg], A, B, C, D, E, F) -> Node[Msg]
+
+pub fn[A : Hash, B : Hash, C : Hash, D : Hash, E : Hash, F : Hash, G : Hash, Msg] lazy7((A, B, C, D, E, F, G) -> Node[Msg], A, B, C, D, E, F, G) -> Node[Msg]
+
+pub fn[A : Hash, B : Hash, C : Hash, D : Hash, E : Hash, F : Hash, G : Hash, H : Hash, Msg] lazy8((A, B, C, D, E, F, G, H) -> Node[Msg], A, B, C, D, E, F, G, H) -> Node[Msg]
+
+pub fn no_javascript_or_html_uri(String) -> String
+
+pub fn no_javascript_uri(String) -> String
+
+pub fn[Msg] node(String, Array[Attribute[Msg]], Array[Node[Msg]], namespace_uri? : String) -> Node[Msg]
+
+pub fn[Msg] on(String, Handler[Msg]) -> Attribute[Msg]
+
+pub fn[Msg] property(String, @json.Json) -> Attribute[Msg]
+
+pub fn[Msg] style(String, String) -> Attribute[Msg]
+
+pub let svg_namespace : String
+
+pub fn[Msg] text(String) -> Node[Msg]
+
+pub let xlink_namespace : String
+
+// Errors
+
+// Types and methods
+pub enum Attribute[Msg] {
+  Attr(String, String)
+  AttrNS(namespace_uri~ : String, String, String)
+  Property(String, @json.Json)
+  Style(String, String)
+  On(String, Handler[Msg])
+}
+pub fn[A, B] Attribute::map(Self[A], (A) -> B) -> Self[B]
+
+#derive(Eq, @debug.Debug)
+pub(all) struct EventResult[Msg] {
+  message : Msg
+  stop_propagation : Bool
+  prevent_default : Bool
+}
+
+pub(all) enum Handler[Msg] {
+  Normal((Value) -> Msg?)
+  MayStopPropagation((Value) -> (Msg, Bool)?)
+  MayPreventDefault((Value) -> (Msg, Bool)?)
+  Custom((Value) -> EventResult[Msg]?)
+}
+pub fn[A, B] Handler::map(Self[A], (A) -> B) -> Self[B]
+pub fn[Msg] Handler::run(Self[Msg], Value) -> EventResult[Msg]?
+
+type JsValue
+
+pub enum Node[Msg] {
+  Text(String)
+  Element(tag~ : String, namespace_uri~ : String?, attrs~ : Array[Attribute[Msg]], children~ : Array[Node[Msg]])
+  KeyedElement(tag~ : String, namespace_uri~ : String?, attrs~ : Array[Attribute[Msg]], children~ : Array[(String, Node[Msg])])
+  Lazy(key~ : Int32, render~ : () -> Node[Msg])
+}
+pub fn[A, B] Node::map(Self[A], (A) -> B) -> Self[B]
+pub fn[Msg] Node::to_rabbita(Self[Msg], @cmd.Emit[Msg]) -> @html.Html
+pub fn[Msg] Node::to_string(Self[Msg]) -> String
+
+pub struct Value {
+  // private fields
+}
+pub fn Value::as_array(Self) -> Array[Self]?
+pub fn Value::as_bool(Self) -> Bool?
+pub fn Value::as_double(Self) -> Double?
+pub fn Value::as_int(Self) -> Int32?
+pub fn Value::as_string(Self) -> String?
+pub fn Value::at(Self, Array[String]) -> Self?
+pub fn Value::field(Self, String) -> Self?
+pub fn[T] Value::from_host(T) -> Self
+pub fn Value::from_json(@json.Json) -> Self
+pub fn Value::index(Self, Int32) -> Self?
+pub fn Value::is_null(Self) -> Bool
+
+// Type aliases
+
+// Traits

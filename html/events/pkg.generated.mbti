@@ -1,0 +1,55 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/html/events"
+
+import {
+  "elm-mbt/virtual_dom",
+}
+
+// Values
+pub fn[Msg] custom(String, (@virtual_dom.Value) -> @virtual_dom.EventResult[Msg]?) -> @virtual_dom.Attribute[Msg]
+
+pub fn key_code(@virtual_dom.Value) -> Int32?
+
+pub fn[Msg] on(String, (@virtual_dom.Value) -> Msg?) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] on_blur(Msg) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] on_check((Bool) -> Msg) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] on_click(Msg) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] on_double_click(Msg) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] on_focus(Msg) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] on_input((String) -> Msg) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] on_mouse_down(Msg) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] on_mouse_enter(Msg) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] on_mouse_leave(Msg) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] on_mouse_out(Msg) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] on_mouse_over(Msg) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] on_mouse_up(Msg) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] on_submit(Msg) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] prevent_default_on(String, (@virtual_dom.Value) -> (Msg, Bool)?) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] stop_propagation_on(String, (@virtual_dom.Value) -> (Msg, Bool)?) -> @virtual_dom.Attribute[Msg]
+
+pub fn target_checked(@virtual_dom.Value) -> Bool?
+
+pub fn target_value(@virtual_dom.Value) -> String?
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+
+// Traits

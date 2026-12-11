@@ -1,0 +1,12 @@
+import {
+  "elm-mbt/virtual_dom",
+}
+
+supported_targets = "js+native+wasm"
+
+import {
+  "elm-mbt/svg/attributes",
+  "elm-mbt/svg/events",
+  "elm-mbt/svg/keyed",
+  "elm-mbt/svg/lazy",
+} for "test"

@@ -1,0 +1,7 @@
+members = [
+  "./virtual_dom",
+  "./html",
+  "./svg",
+  "./examples",
+  "./.repos/rabbita/rabbita",
+]
