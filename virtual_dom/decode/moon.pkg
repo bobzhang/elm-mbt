@@ -1,0 +1,9 @@
+import {
+  "bobzhang/virtual_dom",
+}
+
+supported_targets = "js+native+wasm"
+
+import {
+  "bobzhang/virtual_dom/decode",
+} for "test"

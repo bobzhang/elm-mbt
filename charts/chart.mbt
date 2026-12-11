@@ -1983,6 +1983,7 @@ pub fn[Data, Msg] none() -> Element[Data, Msg] {
 
 ///|
 /// A bin of data, see `binned`.
+#derive(Eq, Debug)
 pub(all) struct Bin[Data] {
   bin : Double
   data : Array[Data]

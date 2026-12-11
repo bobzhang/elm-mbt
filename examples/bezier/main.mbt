@@ -63,13 +63,12 @@ fn num(d : Double) -> String {
 }
 
 ///|
-fn pointer(event : @virtual_dom.Value) -> Msg? {
-  guard event.field("offsetX").bind(v => v.as_double()) is Some(x) &&
-    event.field("offsetY").bind(v => v.as_double()) is Some(y) else {
-    None
-  }
-  Some(Move(x, y))
-}
+/// Pointer position in SVG coordinates, built from decoder combinators.
+let pointer : @decode.Decoder[Msg] = @decode.map2(
+  @decode.field("offsetX", @decode.double),
+  @decode.field("offsetY", @decode.double),
+  (x, y) => Move(x, y),
+)
 
 ///|
 fn curve_d(points : Array[(Double, Double)]) -> String {

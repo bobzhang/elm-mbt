@@ -730,3 +730,12 @@ test "events find the nearest dot" {
     fail("expected leave")
   }
 }
+
+///|
+test "binned groups data and bins compare structurally" {
+  let bins = @charts.binned([1.0, 2.5, 7.0, 8.0], 5.0, x => x)
+  debug_inspect(bins, content=(
+    #|[{ bin: 0, data: [1, 2.5] }, { bin: 5, data: [7, 8] }]
+  ))
+  assert_eq(bins, @charts.binned([1.0, 2.5, 7.0, 8.0], 5.0, x => x))
+}

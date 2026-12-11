@@ -1,0 +1,52 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "bobzhang/virtual_dom/decode"
+
+import {
+  "bobzhang/virtual_dom",
+}
+
+// Values
+pub fn[A, B] and_then((@virtual_dom.Value) -> A?, (A) -> (@virtual_dom.Value) -> B?) -> (@virtual_dom.Value) -> B?
+
+pub fn[T] array((@virtual_dom.Value) -> T?) -> (@virtual_dom.Value) -> Array[T]?
+
+pub fn[T] at(Array[String], (@virtual_dom.Value) -> T?) -> (@virtual_dom.Value) -> T?
+
+pub fn bool(@virtual_dom.Value) -> Bool?
+
+pub fn double(@virtual_dom.Value) -> Double?
+
+pub fn[T] fail() -> (@virtual_dom.Value) -> T?
+
+pub fn[T] field(String, (@virtual_dom.Value) -> T?) -> (@virtual_dom.Value) -> T?
+
+pub fn[T] filter((@virtual_dom.Value) -> T?, (T) -> Bool) -> (@virtual_dom.Value) -> T?
+
+pub fn[T] index(Int32, (@virtual_dom.Value) -> T?) -> (@virtual_dom.Value) -> T?
+
+pub fn int(@virtual_dom.Value) -> Int32?
+
+pub fn[A, B] map((@virtual_dom.Value) -> A?, (A) -> B) -> (@virtual_dom.Value) -> B?
+
+pub fn[A, B, C] map2((@virtual_dom.Value) -> A?, (@virtual_dom.Value) -> B?, (A, B) -> C) -> (@virtual_dom.Value) -> C?
+
+pub fn[A, B, C, D] map3((@virtual_dom.Value) -> A?, (@virtual_dom.Value) -> B?, (@virtual_dom.Value) -> C?, (A, B, C) -> D) -> (@virtual_dom.Value) -> D?
+
+pub fn[T] maybe((@virtual_dom.Value) -> T?) -> (@virtual_dom.Value) -> T??
+
+pub fn[T] nullable((@virtual_dom.Value) -> T?) -> (@virtual_dom.Value) -> T??
+
+pub fn[T] one_of(Array[(@virtual_dom.Value) -> T?]) -> (@virtual_dom.Value) -> T?
+
+pub fn string(@virtual_dom.Value) -> String?
+
+pub fn[T] succeed(T) -> (@virtual_dom.Value) -> T?
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+pub type Decoder[T] = (@virtual_dom.Value) -> T?
+
+// Traits

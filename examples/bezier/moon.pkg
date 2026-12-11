@@ -1,5 +1,6 @@
 import {
   "bobzhang/virtual_dom",
+  "bobzhang/virtual_dom/decode",
   "bobzhang/svg",
   "bobzhang/svg/attributes" @sa,
   "bobzhang/svg/events" @se,

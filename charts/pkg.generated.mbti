@@ -149,6 +149,7 @@ pub fn[Data, Msg] y_ticks(attrs? : Array[(@config.Ticks) -> @config.Ticks]) -> E
 // Errors
 
 // Types and methods
+#derive(Eq, @debug.Debug)
 pub(all) struct Bin[Data] {
   bin : Double
   data : Array[Data]

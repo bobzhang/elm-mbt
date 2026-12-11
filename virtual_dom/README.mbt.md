@@ -13,6 +13,11 @@ public API: a typed, message-generic node tree that `bobzhang/html` and
   `(Value) -> ...?`, and returning `None` ignores the event.
 - `Value`: the event object. On JS it wraps the live DOM event. On other
   backends it wraps `Json`, so `Value::from_json` makes decoders testable.
+- `bobzhang/virtual_dom/decode`: Elm-style combinators over those decoder
+  functions: `string`, `double`, `int`, `bool`, `field`, `at`, `index`,
+  `array`, `nullable`, `maybe`, `one_of`, `map`/`map2`/`map3`, `and_then`,
+  `filter`, `succeed` and `fail`. For example:
+  `@decode.map2(@decode.field("offsetX", @decode.double), @decode.field("offsetY", @decode.double), (x, y) => Move(x, y))`.
 
 Rendering:
 
