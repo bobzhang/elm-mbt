@@ -1,10 +1,10 @@
 import {
-  "elm-mbt/html",
-  "elm-mbt/html/attributes" @ha,
-  "elm-mbt/html/events" @he,
-  "elm-mbt/html/keyed" @hk,
-  "moonbit-community/rabbita",
-  "moonbit-community/rabbita/cmd",
+  "bobzhang/html",
+  "bobzhang/html/attributes" @ha,
+  "bobzhang/html/events" @he,
+  "bobzhang/html/keyed" @hk,
+  "bobzhang/rabbita",
+  "bobzhang/rabbita/cmd",
 }
 
 supported_targets = "js"

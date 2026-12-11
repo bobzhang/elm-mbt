@@ -1,5 +1,5 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "elm-mbt/charts/internal/helpers"
+package "bobzhang/charts/internal/helpers"
 
 // Values
 pub fn[C] apply(Array[(C) -> C], C) -> C

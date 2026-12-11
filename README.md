@@ -5,18 +5,20 @@ Ports of Elm packages to idiomatic MoonBit, as separate modules in one
 
 | Elm package           | Module                  | Directory       |
 | --------------------- | ----------------------- | --------------- |
-| `elm/virtual-dom`     | `elm-mbt/virtual_dom`   | `virtual_dom/`  |
-| `elm/html`            | `elm-mbt/html`          | `html/`         |
-| `elm/svg`             | `elm-mbt/svg`           | `svg/`          |
-| `terezka/intervals` (+ the `elm/time` / date-format bits it needs) | `elm-mbt/intervals` | `intervals/` |
-| `terezka/elm-charts`  | `elm-mbt/charts`        | `charts/`       |
-| examples              | `elm-mbt/examples`      | `examples/`     |
+| `elm/virtual-dom`     | `bobzhang/virtual_dom`   | `virtual_dom/`  |
+| `elm/html`            | `bobzhang/html`          | `html/`         |
+| `elm/svg`             | `bobzhang/svg`           | `svg/`          |
+| `terezka/intervals` (+ the `elm/time` / date-format bits it needs) | `bobzhang/intervals` | `intervals/` |
+| `terezka/elm-charts`  | `bobzhang/charts`        | `charts/`       |
+| examples              | `bobzhang/examples`      | `examples/`     |
 
 The Elm architecture runtime is [rabbita](https://github.com/moonbit-community/rabbita),
 vendored as a git submodule in `.repos/rabbita` and used as a workspace member.
 Views are `@virtual_dom.Node[Msg]` values. `node.to_rabbita(emit)` turns one
 into rabbita `Html`, and rabbita diffs and patches the DOM.
 `node.to_string()` renders HTML/SVG on every backend.
+
+Live demos: https://bobzhang.github.io/elm-mbt/
 
 ## Local rabbita patch (to upstream)
 
@@ -29,6 +31,10 @@ only adds API:
   namespace, so `createElementNS` is used (needed for SVG and MathML).
 - `@html.Attrs::on(event, (Event) -> Cmd)`: listen to any DOM event by name.
 - `@html.Attrs::property` is now public.
+
+Until this lands upstream, the patched fork is published as `bobzhang/rabbita`
+(branch `html-namespace-and-generic-events` of github.com/bobzhang/rabbita),
+and these modules depend on it instead of `moonbit-community/rabbita`.
 
 ## Backends
 

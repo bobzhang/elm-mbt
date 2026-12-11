@@ -1,8 +1,8 @@
-name = "elm-mbt/intervals"
+name = "bobzhang/intervals"
 
 version = "0.1.0"
 
-repository = ""
+repository = "https://github.com/bobzhang/elm-mbt"
 
 license = "BSD-3-Clause"
 

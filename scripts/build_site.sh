@@ -8,7 +8,7 @@ rm -rf "$out"
 mkdir -p "$out/js"
 cp site/*.html site/*.css "$out/"
 for demo in svg_demo bezier clock todo springs charts_gallery; do
-  cp "_build/js/release/build/elm-mbt/examples/$demo/$demo.js" "$out/js/$demo.js"
+  cp "_build/js/release/build/bobzhang/examples/$demo/$demo.js" "$out/js/$demo.js"
 done
 touch "$out/.nojekyll"
 echo "site assembled in $out/"

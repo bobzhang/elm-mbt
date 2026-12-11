@@ -1,10 +1,10 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "elm-mbt/charts/internal/events"
+package "bobzhang/charts/internal/events"
 
 import {
-  "elm-mbt/charts/internal/coordinates",
-  "elm-mbt/charts/internal/item",
-  "elm-mbt/charts/internal/many",
+  "bobzhang/charts/internal/coordinates",
+  "bobzhang/charts/internal/item",
+  "bobzhang/charts/internal/many",
 }
 
 // Values

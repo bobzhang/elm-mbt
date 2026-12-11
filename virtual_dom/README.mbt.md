@@ -1,8 +1,8 @@
-# elm-mbt/virtual_dom
+# bobzhang/virtual_dom
 
 A MoonBit port of [elm/virtual-dom](https://package.elm-lang.org/packages/elm/virtual-dom/latest/)'s
-public API: a typed, message-generic node tree that `elm-mbt/html` and
-`elm-mbt/svg` are built on.
+public API: a typed, message-generic node tree that `bobzhang/html` and
+`bobzhang/svg` are built on.
 
 - `Node[Msg]`: `node(tag, attrs, children, namespace_uri?)`, `keyed_node`,
   `text`, `lazy1`..`lazy8`, and `Node::map`.

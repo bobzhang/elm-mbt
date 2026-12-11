@@ -1,6 +1,6 @@
 import {
-  "elm-mbt/virtual_dom",
-  "elm-mbt/html",
+  "bobzhang/virtual_dom",
+  "bobzhang/html",
 }
 
 supported_targets = "js+native+wasm"

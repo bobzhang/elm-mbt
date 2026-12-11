@@ -148,7 +148,7 @@ fn view(model : Model) -> Html[Msg] {
       ]),
     ]),
     p(attrs=[@ha.class("readout")], [
-      text("Rendered with elm-mbt/html; rabbita patches the DOM."),
+      text("Rendered with bobzhang/html; rabbita patches the DOM."),
     ]),
   ])
 }

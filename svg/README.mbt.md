@@ -1,18 +1,18 @@
-# elm-mbt/svg
+# bobzhang/svg
 
 A MoonBit port of [elm/svg](https://package.elm-lang.org/packages/elm/svg/latest/):
 SVG nodes, attributes and events, built on
-[`elm-mbt/virtual_dom`](../virtual_dom). Views are plain values of type
+[`bobzhang/virtual_dom`](../virtual_dom). Views are plain values of type
 `Svg[Msg]`; render them to a string on any backend, or hand them to
 [rabbita](https://github.com/moonbit-community/rabbita) on the JS backend.
 
 | Elm                | MoonBit package           |
 | ------------------ | ------------------------- |
-| `Svg`              | `elm-mbt/svg`             |
-| `Svg.Attributes`   | `elm-mbt/svg/attributes`  |
-| `Svg.Events`       | `elm-mbt/svg/events`      |
-| `Svg.Keyed`        | `elm-mbt/svg/keyed`       |
-| `Svg.Lazy`         | `elm-mbt/svg/lazy`        |
+| `Svg`              | `bobzhang/svg`             |
+| `Svg.Attributes`   | `bobzhang/svg/attributes`  |
+| `Svg.Events`       | `bobzhang/svg/events`      |
+| `Svg.Keyed`        | `bobzhang/svg/keyed`       |
+| `Svg.Lazy`         | `bobzhang/svg/lazy`        |
 
 ## Example
 

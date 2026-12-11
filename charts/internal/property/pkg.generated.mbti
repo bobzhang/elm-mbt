@@ -1,5 +1,5 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "elm-mbt/charts/internal/property"
+package "bobzhang/charts/internal/property"
 
 import {
   "moonbitlang/core/debug",

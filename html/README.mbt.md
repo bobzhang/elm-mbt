@@ -1,17 +1,17 @@
-# elm-mbt/html
+# bobzhang/html
 
 A MoonBit port of [elm/html](https://package.elm-lang.org/packages/elm/html/latest/),
-built on [`elm-mbt/virtual_dom`](../virtual_dom).
+built on [`bobzhang/virtual_dom`](../virtual_dom).
 
 | Elm               | MoonBit package            |
 | ----------------- | -------------------------- |
-| `Html`            | `elm-mbt/html`             |
-| `Html.Attributes` | `elm-mbt/html/attributes`  |
-| `Html.Events`     | `elm-mbt/html/events`      |
-| `Html.Keyed`      | `elm-mbt/html/keyed`       |
-| `Html.Lazy`       | `elm-mbt/html/lazy`        |
+| `Html`            | `bobzhang/html`             |
+| `Html.Attributes` | `bobzhang/html/attributes`  |
+| `Html.Events`     | `bobzhang/html/events`      |
+| `Html.Keyed`      | `bobzhang/html/keyed`       |
+| `Html.Lazy`       | `bobzhang/html/lazy`        |
 
-Conventions, which are the same as in `elm-mbt/svg`:
+Conventions, which are the same as in `bobzhang/svg`:
 
 - Elements are written as `div(attrs=[class("box")], [text("hi")])`. Void
   elements (`br`, `hr`, `img`, `input`, ...) take only `attrs?`.

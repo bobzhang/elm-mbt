@@ -1,8 +1,8 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "elm-mbt/html/attributes"
+package "bobzhang/html/attributes"
 
 import {
-  "elm-mbt/virtual_dom",
+  "bobzhang/virtual_dom",
   "moonbitlang/core/json",
 }
 

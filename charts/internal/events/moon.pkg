@@ -1,8 +1,8 @@
 import {
-  "elm-mbt/charts/internal/coordinates" @coord,
-  "elm-mbt/charts/internal/svg" @isvg,
-  "elm-mbt/charts/internal/item" @i,
-  "elm-mbt/charts/internal/many" @m,
+  "bobzhang/charts/internal/coordinates" @coord,
+  "bobzhang/charts/internal/svg" @isvg,
+  "bobzhang/charts/internal/item" @i,
+  "bobzhang/charts/internal/many" @m,
 }
 
 supported_targets = "js+native+wasm"

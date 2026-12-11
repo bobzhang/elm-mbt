@@ -1,14 +1,14 @@
 import {
-  "elm-mbt/virtual_dom",
+  "bobzhang/virtual_dom",
 }
 
 import {
-  "elm-mbt/virtual_dom",
-  "elm-mbt/html/attributes",
-  "elm-mbt/html/events",
-  "elm-mbt/html/keyed",
-  "elm-mbt/html/lazy",
-  "moonbit-community/rabbita/cmd",
+  "bobzhang/virtual_dom",
+  "bobzhang/html/attributes",
+  "bobzhang/html/events",
+  "bobzhang/html/keyed",
+  "bobzhang/html/lazy",
+  "bobzhang/rabbita/cmd",
 } for "test"
 
 supported_targets = "js+native+wasm"

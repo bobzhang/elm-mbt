@@ -1,9 +1,9 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "elm-mbt/charts/internal/interpolation"
+package "bobzhang/charts/internal/interpolation"
 
 import {
-  "elm-mbt/charts/internal/commands",
-  "elm-mbt/charts/internal/coordinates",
+  "bobzhang/charts/internal/commands",
+  "bobzhang/charts/internal/coordinates",
 }
 
 // Values

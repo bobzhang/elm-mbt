@@ -1,9 +1,9 @@
 import {
-  "elm-mbt/virtual_dom" @vd,
-  "elm-mbt/charts/internal/helpers",
-  "elm-mbt/charts/internal/coordinates" @coord,
-  "elm-mbt/charts/internal/svg" @isvg,
-  "elm-mbt/charts/internal/events" @ie,
+  "bobzhang/virtual_dom" @vd,
+  "bobzhang/charts/internal/helpers",
+  "bobzhang/charts/internal/coordinates" @coord,
+  "bobzhang/charts/internal/svg" @isvg,
+  "bobzhang/charts/internal/events" @ie,
 }
 
 supported_targets = "js+native+wasm"

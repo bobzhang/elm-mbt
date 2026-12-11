@@ -1,13 +1,13 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "elm-mbt/charts/internal/svg"
+package "bobzhang/charts/internal/svg"
 
 import {
-  "elm-mbt/charts/internal/commands",
-  "elm-mbt/charts/internal/coordinates",
-  "elm-mbt/charts/internal/helpers",
-  "elm-mbt/intervals",
-  "elm-mbt/intervals/time",
-  "elm-mbt/virtual_dom",
+  "bobzhang/charts/internal/commands",
+  "bobzhang/charts/internal/coordinates",
+  "bobzhang/charts/internal/helpers",
+  "bobzhang/intervals",
+  "bobzhang/intervals/time",
+  "bobzhang/virtual_dom",
   "moonbitlang/core/debug",
 }
 

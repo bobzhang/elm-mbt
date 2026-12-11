@@ -1,26 +1,26 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "elm-mbt/charts/svg"
+package "bobzhang/charts/svg"
 
 import {
-  "elm-mbt/charts/internal/coordinates",
-  "elm-mbt/charts/internal/helpers",
-  "elm-mbt/intervals",
-  "elm-mbt/intervals/time",
-  "elm-mbt/virtual_dom",
+  "bobzhang/charts/internal/coordinates",
+  "bobzhang/charts/internal/helpers",
+  "bobzhang/intervals",
+  "bobzhang/intervals/time",
+  "bobzhang/virtual_dom",
 }
 
 // Values
-pub fn[Data, Msg] area(@coordinates.Plane, Array[Data], (Data) -> Double, to_y2? : (Data) -> Double?, (Data) -> Double?, attrs? : Array[(@elm-mbt/charts/internal/svg.Interpolation) -> @elm-mbt/charts/internal/svg.Interpolation]) -> @virtual_dom.Node[Msg]
+pub fn[Data, Msg] area(@coordinates.Plane, Array[Data], (Data) -> Double, to_y2? : (Data) -> Double?, (Data) -> Double?, attrs? : Array[(@bobzhang/charts/internal/svg.Interpolation) -> @bobzhang/charts/internal/svg.Interpolation]) -> @virtual_dom.Node[Msg]
 
-pub fn[Msg] arrow(@coordinates.Plane, attrs? : Array[(@elm-mbt/charts/internal/svg.Arrow) -> @elm-mbt/charts/internal/svg.Arrow], @coordinates.Point) -> @virtual_dom.Node[Msg]
+pub fn[Msg] arrow(@coordinates.Plane, attrs? : Array[(@bobzhang/charts/internal/svg.Arrow) -> @bobzhang/charts/internal/svg.Arrow], @coordinates.Point) -> @virtual_dom.Node[Msg]
 
-pub fn[Msg] bar(@coordinates.Plane, attrs? : Array[(@elm-mbt/charts/internal/svg.Bar) -> @elm-mbt/charts/internal/svg.Bar], @coordinates.Position) -> @virtual_dom.Node[Msg]
+pub fn[Msg] bar(@coordinates.Plane, attrs? : Array[(@bobzhang/charts/internal/svg.Bar) -> @bobzhang/charts/internal/svg.Bar], @coordinates.Position) -> @virtual_dom.Node[Msg]
 
-pub fn[Msg] bar_legend(attrs? : Array[(@elm-mbt/charts/internal/svg.Legend) -> @elm-mbt/charts/internal/svg.Legend], bar? : Array[(@elm-mbt/charts/internal/svg.Bar) -> @elm-mbt/charts/internal/svg.Bar]) -> @virtual_dom.Node[Msg]
+pub fn[Msg] bar_legend(attrs? : Array[(@bobzhang/charts/internal/svg.Legend) -> @bobzhang/charts/internal/svg.Legend], bar? : Array[(@bobzhang/charts/internal/svg.Bar) -> @bobzhang/charts/internal/svg.Bar]) -> @virtual_dom.Node[Msg]
 
-pub fn[Data, Msg] dot(@coordinates.Plane, Data, (Data) -> Double, (Data) -> Double, attrs? : Array[(@elm-mbt/charts/internal/svg.Dot) -> @elm-mbt/charts/internal/svg.Dot]) -> @virtual_dom.Node[Msg]
+pub fn[Data, Msg] dot(@coordinates.Plane, Data, (Data) -> Double, (Data) -> Double, attrs? : Array[(@bobzhang/charts/internal/svg.Dot) -> @bobzhang/charts/internal/svg.Dot]) -> @virtual_dom.Node[Msg]
 
-pub let floats : @elm-mbt/charts/internal/svg.Generator[Double]
+pub let floats : @bobzhang/charts/internal/svg.Generator[Double]
 
 pub fn format_time(@time.Zone, @intervals.Time) -> String
 
@@ -28,7 +28,7 @@ pub fn from_cartesian(@coordinates.Plane, @coordinates.Point) -> @coordinates.Po
 
 pub fn from_svg(@coordinates.Plane, @coordinates.Point) -> @coordinates.Point
 
-pub fn[A] generate(Int32, @elm-mbt/charts/internal/svg.Generator[A], @coordinates.Axis) -> Array[A]
+pub fn[A] generate(Int32, @bobzhang/charts/internal/svg.Generator[A], @coordinates.Axis) -> Array[A]
 
 pub fn[A] get_nearest((A) -> @coordinates.Position, Array[A], @coordinates.Plane, @coordinates.Point) -> Array[A]
 
@@ -42,13 +42,13 @@ pub fn[A] get_nearest_x((A) -> @coordinates.Position, Array[A], @coordinates.Pla
 
 pub fn[Msg] hide_overflow(@coordinates.Plane) -> @virtual_dom.Attribute[Msg]
 
-pub fn[Data, Msg] interpolation(@coordinates.Plane, Array[Data], (Data) -> Double, (Data) -> Double?, attrs? : Array[(@elm-mbt/charts/internal/svg.Interpolation) -> @elm-mbt/charts/internal/svg.Interpolation]) -> @virtual_dom.Node[Msg]
+pub fn[Data, Msg] interpolation(@coordinates.Plane, Array[Data], (Data) -> Double, (Data) -> Double?, attrs? : Array[(@bobzhang/charts/internal/svg.Interpolation) -> @bobzhang/charts/internal/svg.Interpolation]) -> @virtual_dom.Node[Msg]
 
-pub let ints : @elm-mbt/charts/internal/svg.Generator[Int32]
+pub let ints : @bobzhang/charts/internal/svg.Generator[Int32]
 
-pub fn[Msg] label(@coordinates.Plane, attrs? : Array[(@elm-mbt/charts/internal/svg.Label) -> @elm-mbt/charts/internal/svg.Label], Array[@virtual_dom.Node[Msg]], @coordinates.Point) -> @virtual_dom.Node[Msg]
+pub fn[Msg] label(@coordinates.Plane, attrs? : Array[(@bobzhang/charts/internal/svg.Label) -> @bobzhang/charts/internal/svg.Label], Array[@virtual_dom.Node[Msg]], @coordinates.Point) -> @virtual_dom.Node[Msg]
 
-pub fn[Msg] legends_at(@coordinates.Plane, Double, Double, attrs? : Array[(@elm-mbt/charts/internal/svg.Legends) -> @elm-mbt/charts/internal/svg.Legends], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+pub fn[Msg] legends_at(@coordinates.Plane, Double, Double, attrs? : Array[(@bobzhang/charts/internal/svg.Legends) -> @bobzhang/charts/internal/svg.Legends], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
 
 pub fn length_in_cartesian_x(@coordinates.Plane, Double) -> Double
 
@@ -58,50 +58,50 @@ pub fn length_in_svg_x(@coordinates.Plane, Double) -> Double
 
 pub fn length_in_svg_y(@coordinates.Plane, Double) -> Double
 
-pub fn[Msg] line(@coordinates.Plane, attrs? : Array[(@elm-mbt/charts/internal/svg.Line) -> @elm-mbt/charts/internal/svg.Line]) -> @virtual_dom.Node[Msg]
+pub fn[Msg] line(@coordinates.Plane, attrs? : Array[(@bobzhang/charts/internal/svg.Line) -> @bobzhang/charts/internal/svg.Line]) -> @virtual_dom.Node[Msg]
 
-pub fn[Msg] line_legend(attrs? : Array[(@elm-mbt/charts/internal/svg.Legend) -> @elm-mbt/charts/internal/svg.Legend], interpolation? : Array[(@elm-mbt/charts/internal/svg.Interpolation) -> @elm-mbt/charts/internal/svg.Interpolation], dot? : Array[(@elm-mbt/charts/internal/svg.Dot) -> @elm-mbt/charts/internal/svg.Dot]) -> @virtual_dom.Node[Msg]
+pub fn[Msg] line_legend(attrs? : Array[(@bobzhang/charts/internal/svg.Legend) -> @bobzhang/charts/internal/svg.Legend], interpolation? : Array[(@bobzhang/charts/internal/svg.Interpolation) -> @bobzhang/charts/internal/svg.Interpolation], dot? : Array[(@bobzhang/charts/internal/svg.Dot) -> @bobzhang/charts/internal/svg.Dot]) -> @virtual_dom.Node[Msg]
 
 pub fn[Msg] position(@coordinates.Plane, Double, Double, Double, Double, Double) -> @virtual_dom.Attribute[Msg]
 
 pub fn[Msg] position_html(@coordinates.Plane, Double, Double, Double, Double, Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
 
-pub fn[Msg] rect(@coordinates.Plane, attrs? : Array[(@elm-mbt/charts/internal/svg.Rect) -> @elm-mbt/charts/internal/svg.Rect]) -> @virtual_dom.Node[Msg]
+pub fn[Msg] rect(@coordinates.Plane, attrs? : Array[(@bobzhang/charts/internal/svg.Rect) -> @bobzhang/charts/internal/svg.Rect]) -> @virtual_dom.Node[Msg]
 
-pub fn times(@time.Zone) -> @elm-mbt/charts/internal/svg.Generator[@intervals.Time]
+pub fn times(@time.Zone) -> @bobzhang/charts/internal/svg.Generator[@intervals.Time]
 
-pub fn[Msg] tooltip(@coordinates.Plane, @coordinates.Position, attrs? : Array[(@elm-mbt/charts/internal/svg.Tooltip) -> @elm-mbt/charts/internal/svg.Tooltip], html_attrs? : Array[@virtual_dom.Attribute[@helpers.Never]], Array[@virtual_dom.Node[@helpers.Never]]) -> @virtual_dom.Node[Msg]
+pub fn[Msg] tooltip(@coordinates.Plane, @coordinates.Position, attrs? : Array[(@bobzhang/charts/internal/svg.Tooltip) -> @bobzhang/charts/internal/svg.Tooltip], html_attrs? : Array[@virtual_dom.Attribute[@helpers.Never]], Array[@virtual_dom.Node[@helpers.Never]]) -> @virtual_dom.Node[Msg]
 
-pub fn[Msg] x_tick(@coordinates.Plane, attrs? : Array[(@elm-mbt/charts/internal/svg.Tick) -> @elm-mbt/charts/internal/svg.Tick], @coordinates.Point) -> @virtual_dom.Node[Msg]
+pub fn[Msg] x_tick(@coordinates.Plane, attrs? : Array[(@bobzhang/charts/internal/svg.Tick) -> @bobzhang/charts/internal/svg.Tick], @coordinates.Point) -> @virtual_dom.Node[Msg]
 
-pub fn[Msg] y_tick(@coordinates.Plane, attrs? : Array[(@elm-mbt/charts/internal/svg.Tick) -> @elm-mbt/charts/internal/svg.Tick], @coordinates.Point) -> @virtual_dom.Node[Msg]
+pub fn[Msg] y_tick(@coordinates.Plane, attrs? : Array[(@bobzhang/charts/internal/svg.Tick) -> @bobzhang/charts/internal/svg.Tick], @coordinates.Point) -> @virtual_dom.Node[Msg]
 
 // Errors
 
 // Types and methods
 
 // Type aliases
-pub using @elm-mbt/charts/internal/svg {type Arrow}
+pub using @bobzhang/charts/internal/svg {type Arrow}
 
 pub using @coordinates {type Axis}
 
-pub using @elm-mbt/charts/internal/svg {type Bar}
+pub using @bobzhang/charts/internal/svg {type Bar}
 
-pub using @elm-mbt/charts/internal/svg {type Dot}
+pub using @bobzhang/charts/internal/svg {type Dot}
 
-pub using @elm-mbt/charts/internal/svg {type Generator}
+pub using @bobzhang/charts/internal/svg {type Generator}
 
 pub using @virtual_dom {type Node as Html}
 
-pub using @elm-mbt/charts/internal/svg {type Interpolation}
+pub using @bobzhang/charts/internal/svg {type Interpolation}
 
-pub using @elm-mbt/charts/internal/svg {type Label}
+pub using @bobzhang/charts/internal/svg {type Label}
 
-pub using @elm-mbt/charts/internal/svg {type Legend}
+pub using @bobzhang/charts/internal/svg {type Legend}
 
-pub using @elm-mbt/charts/internal/svg {type Legends}
+pub using @bobzhang/charts/internal/svg {type Legends}
 
-pub using @elm-mbt/charts/internal/svg {type Line}
+pub using @bobzhang/charts/internal/svg {type Line}
 
 pub using @coordinates {type Plane}
 
@@ -109,15 +109,15 @@ pub using @coordinates {type Point}
 
 pub using @coordinates {type Position}
 
-pub using @elm-mbt/charts/internal/svg {type Rect}
+pub using @bobzhang/charts/internal/svg {type Rect}
 
 pub using @virtual_dom {type Node as Svg}
 
-pub using @elm-mbt/charts/internal/svg {type Tick}
+pub using @bobzhang/charts/internal/svg {type Tick}
 
 pub using @intervals {type Time}
 
-pub using @elm-mbt/charts/internal/svg {type Tooltip}
+pub using @bobzhang/charts/internal/svg {type Tooltip}
 
 pub using @time {type Zone}
 

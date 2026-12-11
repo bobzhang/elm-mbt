@@ -1,13 +1,13 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "elm-mbt/charts/internal/produce"
+package "bobzhang/charts/internal/produce"
 
 import {
-  "elm-mbt/charts/internal/config",
-  "elm-mbt/charts/internal/coordinates",
-  "elm-mbt/charts/internal/item",
-  "elm-mbt/charts/internal/property",
-  "elm-mbt/charts/internal/svg",
-  "elm-mbt/virtual_dom",
+  "bobzhang/charts/internal/config",
+  "bobzhang/charts/internal/coordinates",
+  "bobzhang/charts/internal/item",
+  "bobzhang/charts/internal/property",
+  "bobzhang/charts/internal/svg",
+  "bobzhang/virtual_dom",
 }
 
 // Values

@@ -1,8 +1,8 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "elm-mbt/intervals"
+package "bobzhang/intervals"
 
 import {
-  "elm-mbt/intervals/time",
+  "bobzhang/intervals/time",
   "moonbitlang/core/debug",
 }
 

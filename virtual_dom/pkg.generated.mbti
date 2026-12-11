@@ -1,9 +1,9 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "elm-mbt/virtual_dom"
+package "bobzhang/virtual_dom"
 
 import {
-  "moonbit-community/rabbita/cmd",
-  "moonbit-community/rabbita/html",
+  "bobzhang/rabbita/cmd",
+  "bobzhang/rabbita/html",
   "moonbitlang/core/debug",
   "moonbitlang/core/json",
 }

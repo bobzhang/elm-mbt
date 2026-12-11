@@ -1,5 +1,5 @@
 import {
-  "elm-mbt/intervals/time",
+  "bobzhang/intervals/time",
   "moonbitlang/core/double",
   "moonbitlang/core/math",
   "moonbitlang/core/string",

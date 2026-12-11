@@ -1,10 +1,10 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "elm-mbt/charts/internal/legend"
+package "bobzhang/charts/internal/legend"
 
 import {
-  "elm-mbt/charts/internal/config",
-  "elm-mbt/charts/internal/property",
-  "elm-mbt/charts/internal/svg",
+  "bobzhang/charts/internal/config",
+  "bobzhang/charts/internal/property",
+  "bobzhang/charts/internal/svg",
 }
 
 // Values

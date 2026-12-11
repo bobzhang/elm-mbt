@@ -1,8 +1,8 @@
 import {
-  "moonbit-community/rabbita/html",
-  "moonbit-community/rabbita/cmd",
-  "moonbit-community/rabbita/dom",
-  "moonbit-community/rabbita/variant",
+  "bobzhang/rabbita/html",
+  "bobzhang/rabbita/cmd",
+  "bobzhang/rabbita/dom",
+  "bobzhang/rabbita/variant",
 }
 
 warnings = "-unused_package"
@@ -10,6 +10,6 @@ warnings = "-unused_package"
 supported_targets = "js+native+wasm"
 
 import {
-  "moonbit-community/rabbita/html",
-  "moonbit-community/rabbita/cmd",
+  "bobzhang/rabbita/html",
+  "bobzhang/rabbita/cmd",
 } for "test"

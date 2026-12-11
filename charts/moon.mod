@@ -1,23 +1,23 @@
-name = "elm-mbt/charts"
+name = "bobzhang/charts"
 
 version = "0.1.0"
 
 readme = ""
 
-repository = ""
+repository = "https://github.com/bobzhang/elm-mbt"
 
 license = "BSD-3-Clause"
 
 keywords = [ "elm", "svg", "charts", "virtual-dom", "rabbita" ]
 
-description = "Port of terezka/elm-charts: charts as SVG/HTML built on elm-mbt/virtual_dom"
+description = "Port of terezka/elm-charts: charts as SVG/HTML built on bobzhang/virtual_dom"
 
 preferred_target = "js"
 
 import {
-  "elm-mbt/virtual_dom@0.1.0",
-  "elm-mbt/svg@0.1.0",
-  "elm-mbt/html@0.1.0",
-  "elm-mbt/intervals@0.1.0",
-  "moonbit-community/rabbita@0.18.0",
+  "bobzhang/virtual_dom@0.1.0",
+  "bobzhang/svg@0.1.0",
+  "bobzhang/html@0.1.0",
+  "bobzhang/intervals@0.1.0",
+  "bobzhang/rabbita@0.18.0",
 }

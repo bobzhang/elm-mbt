@@ -1,8 +1,8 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "elm-mbt/svg"
+package "bobzhang/svg"
 
 import {
-  "elm-mbt/virtual_dom",
+  "bobzhang/virtual_dom",
 }
 
 // Values

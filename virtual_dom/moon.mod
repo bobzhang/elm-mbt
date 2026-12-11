@@ -1,10 +1,10 @@
-name = "elm-mbt/virtual_dom"
+name = "bobzhang/virtual_dom"
 
 version = "0.1.0"
 
 readme = "README.mbt.md"
 
-repository = ""
+repository = "https://github.com/bobzhang/elm-mbt"
 
 license = "BSD-3-Clause"
 
@@ -15,5 +15,5 @@ description = "Port of elm/virtual-dom: a typed, message-generic node tree that 
 preferred_target = "js"
 
 import {
-  "moonbit-community/rabbita@0.18.0",
+  "bobzhang/rabbita@0.18.0",
 }

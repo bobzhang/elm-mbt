@@ -17,7 +17,7 @@
 pub type Html[Msg] = @virtual_dom.Node[Msg]
 
 ///|
-/// Set attributes on your `Html`. Learn more in the `elm-mbt/html/attributes`
+/// Set attributes on your `Html`. Learn more in the `bobzhang/html/attributes`
 /// package.
 pub type Attribute[Msg] = @virtual_dom.Attribute[Msg]
 

@@ -1,5 +1,5 @@
 // An analog clock: SVG drawing, a rabbita subscription (`@sub.every`), and
-// the time helpers from elm-mbt/intervals/time.
+// the time helpers from bobzhang/intervals/time.
 
 ///|
 using @svg {type Svg, svg, circle, line, g, text_, text}
