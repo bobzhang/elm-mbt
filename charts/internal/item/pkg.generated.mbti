@@ -1,0 +1,107 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/charts/internal/item"
+
+import {
+  "elm-mbt/charts/internal/coordinates",
+  "elm-mbt/charts/internal/helpers",
+  "elm-mbt/charts/internal/property",
+  "elm-mbt/charts/internal/svg",
+  "elm-mbt/virtual_dom",
+}
+
+// Values
+pub fn[X] convert(@coordinates.Plane, Rendered[X]) -> Rendered[X]
+
+pub fn[A, B, X] filter_map((A) -> B?, Array[Rendered[OneMeta[A, X]]]) -> Array[Rendered[OneMeta[B, X]]]
+
+pub fn[Data, X] generalize(Rendered[OneMeta[Data, X]]) -> Rendered[OneMeta[Data, Any]]
+
+pub fn[Data, X] get_color(Rendered[OneMeta[Data, X]]) -> String
+
+pub fn[Data, X] get_datum(Rendered[OneMeta[Data, X]]) -> Data
+
+pub fn[Data, X] get_identification(Rendered[OneMeta[Data, X]]) -> @property.Identification
+
+pub fn[X] get_limits(Rendered[X]) -> @coordinates.Position
+
+pub fn[X] get_limits_in(@coordinates.Plane, Rendered[X]) -> @coordinates.Position
+
+pub fn[X] get_local_plane(Rendered[X]) -> @coordinates.Plane
+
+pub fn[Data, X] get_name(Rendered[OneMeta[Data, X]]) -> String
+
+pub fn[X] get_position(Rendered[X]) -> @coordinates.Position
+
+pub fn[X] get_position_in(@coordinates.Plane, Rendered[X]) -> @coordinates.Position
+
+pub fn[Data] get_size(Rendered[OneMeta[Data, @svg.Dot]]) -> Double
+
+pub fn[Data, X] get_tooltip_value(Rendered[OneMeta[Data, X]]) -> String
+
+pub fn[X] get_top_level_limits(Rendered[X]) -> @coordinates.Position
+
+pub fn[X] get_top_level_plane(Rendered[X]) -> @coordinates.Plane
+
+pub fn[X] get_top_level_position(Rendered[X]) -> @coordinates.Position
+
+pub fn[Data, X] get_x(Rendered[OneMeta[Data, X]]) -> Double
+
+pub fn[Data, X] get_x1(Rendered[OneMeta[Data, X]]) -> Double
+
+pub fn[Data, X] get_x2(Rendered[OneMeta[Data, X]]) -> Double
+
+pub fn[Data, X] get_y(Rendered[OneMeta[Data, X]]) -> Double
+
+pub fn[Data] is_bar(Rendered[OneMeta[Data, Any]]) -> Rendered[OneMeta[Data, @svg.Bar]]?
+
+pub fn[Data] is_dot(Rendered[OneMeta[Data, Any]]) -> Rendered[OneMeta[Data, @svg.Dot]]?
+
+pub fn[Data, X] is_real(Rendered[OneMeta[Data, X]]) -> Bool
+
+pub fn[Data, X] is_same(Rendered[OneMeta[Data, X]], Rendered[OneMeta[Data, X]]) -> Bool
+
+pub fn[A, B, X] map((A) -> B, Rendered[OneMeta[A, X]]) -> Rendered[OneMeta[B, X]]
+
+pub fn[X] render(Rendered[X]) -> @virtual_dom.Node[@helpers.Never]
+
+pub fn[X] tooltip(Rendered[X]) -> Array[@virtual_dom.Node[@helpers.Never]]
+
+// Errors
+
+// Types and methods
+pub(all) enum Any {
+  Dot(@svg.Dot)
+  Bar(@svg.Bar)
+  Custom
+}
+
+pub(all) struct OneMeta[Data, X] {
+  presentation : X
+  color : String
+  datum : Data
+  x1 : Double
+  x2 : Double
+  y : Double
+  is_real : Bool
+  tooltip_text : String
+  name : String?
+  identification : @property.Identification
+  to_any : (X) -> Any
+}
+
+pub(all) struct Rendered[Meta] {
+  meta : Meta
+  limits : @coordinates.Position
+  position : @coordinates.Position
+  local_plane : @coordinates.Plane
+  limits_top : @coordinates.Position
+  position_top : @coordinates.Position
+  plane_top : @coordinates.Plane
+  render : () -> @virtual_dom.Node[@helpers.Never]
+  tooltip : () -> Array[@virtual_dom.Node[@helpers.Never]]
+}
+
+// Type aliases
+pub type One[Data, X] = Rendered[OneMeta[Data, X]]
+
+// Traits

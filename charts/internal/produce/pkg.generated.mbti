@@ -1,0 +1,29 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/charts/internal/produce"
+
+import {
+  "elm-mbt/charts/internal/config",
+  "elm-mbt/charts/internal/coordinates",
+  "elm-mbt/charts/internal/item",
+  "elm-mbt/charts/internal/property",
+  "elm-mbt/charts/internal/svg",
+  "elm-mbt/virtual_dom",
+}
+
+// Values
+pub fn[Data, Inter] to_bar_series(Int32, Array[(@config.Bars[Data]) -> @config.Bars[Data]], Array[@property.Property[Data, Inter, @svg.Bar]], Array[Data]) -> (Int32, Array[@coordinates.Position], (@coordinates.Plane, @coordinates.Plane) -> Array[@item.Rendered[(@item.Rendered[@item.OneMeta[Data, @item.Any]], Array[@item.Rendered[@item.OneMeta[Data, @item.Any]]])]])
+
+pub fn to_default_name(@property.Identification, String?) -> String
+
+pub fn[Data] to_dot_series(Int32, (Data) -> Double, Array[@property.Property[Data, @svg.Interpolation, @svg.Dot]], Array[Data]) -> (Int32, Array[@coordinates.Position], (@coordinates.Plane, @coordinates.Plane) -> Array[@item.Rendered[(@item.Rendered[@item.OneMeta[Data, @item.Any]], Array[@item.Rendered[@item.OneMeta[Data, @item.Any]]])]])
+
+pub fn[Msg] tooltip_row(String, String, String) -> @virtual_dom.Node[Msg]
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+pub type Produced[Data] = (Int32, Array[@coordinates.Position], (@coordinates.Plane, @coordinates.Plane) -> Array[@item.Rendered[(@item.Rendered[@item.OneMeta[Data, @item.Any]], Array[@item.Rendered[@item.OneMeta[Data, @item.Any]]])]])
+
+// Traits

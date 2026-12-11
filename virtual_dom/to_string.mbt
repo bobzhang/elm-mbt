@@ -77,12 +77,24 @@ fn[Msg] write_open(
     !plain.contains("xmlns") {
     write_attr(buf, "xmlns", svg_namespace)
   }
+  // A `style` attribute and `style(...)` declarations end up in one
+  // attribute, the declarations last, as they would in the DOM.
+  let inline_style = plain.get("style")
+  plain.remove("style")
   for k, v in plain {
     write_attr(buf, k, v)
   }
-  if !styles.is_empty() {
+  if styles.is_empty() {
+    if inline_style is Some(inline) {
+      write_attr(buf, "style", inline)
+    }
+  } else {
     let css = StringBuilder()
     let mut first = true
+    if inline_style is Some(inline) && inline != "" {
+      css.write_string(inline)
+      first = false
+    }
     for k, v in styles {
       if !first {
         css.write_string("; ")

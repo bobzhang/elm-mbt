@@ -1,0 +1,11 @@
+import {
+  "elm-mbt/svg" @s,
+  "elm-mbt/svg/attributes" @sa,
+  "elm-mbt/html" @h,
+  "elm-mbt/charts/internal/helpers",
+  "elm-mbt/charts/internal/coordinates" @coord,
+  "elm-mbt/charts/internal/svg" @isvg,
+  "elm-mbt/charts/internal/item" @i,
+}
+
+supported_targets = "js+native+wasm"

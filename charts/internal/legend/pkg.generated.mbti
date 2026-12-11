@@ -1,0 +1,25 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/charts/internal/legend"
+
+import {
+  "elm-mbt/charts/internal/config",
+  "elm-mbt/charts/internal/property",
+  "elm-mbt/charts/internal/svg",
+}
+
+// Values
+pub fn[Data, Inter] to_bar_legends(Int32, Array[(@config.Bars[Data]) -> @config.Bars[Data]], Array[@property.Property[Data, Inter, @svg.Bar]]) -> Array[Legend]
+
+pub fn[Data] to_dot_legends(Int32, Array[@property.Property[Data, @svg.Interpolation, @svg.Dot]]) -> Array[Legend]
+
+// Errors
+
+// Types and methods
+pub(all) enum Legend {
+  BarLegend(String, Array[(@svg.Bar) -> @svg.Bar])
+  LineLegend(String, Array[(@svg.Interpolation) -> @svg.Interpolation], Array[(@svg.Dot) -> @svg.Dot])
+}
+
+// Type aliases
+
+// Traits

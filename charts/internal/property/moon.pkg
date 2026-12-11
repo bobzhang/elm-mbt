@@ -1,0 +1,5 @@
+import {
+  "elm-mbt/charts/internal/helpers",
+}
+
+supported_targets = "js+native+wasm"

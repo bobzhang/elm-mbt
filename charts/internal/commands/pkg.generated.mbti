@@ -1,0 +1,29 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/charts/internal/commands"
+
+import {
+  "elm-mbt/charts/internal/coordinates",
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn description(@coordinates.Plane, Array[Command]) -> String
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub(all) enum Command {
+  Move(Double, Double)
+  Line(Double, Double)
+  CubicBeziers(Double, Double, Double, Double, Double, Double)
+  CubicBeziersShort(Double, Double, Double, Double)
+  QuadraticBeziers(Double, Double, Double, Double)
+  QuadraticBeziersShort(Double, Double)
+  Arc(Double, Double, Int32, Bool, Bool, Double, Double)
+  Close
+}
+
+// Type aliases
+
+// Traits

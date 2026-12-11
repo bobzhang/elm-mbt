@@ -1,0 +1,118 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/charts/item"
+
+import {
+  "elm-mbt/charts/internal/coordinates",
+  "elm-mbt/charts/internal/helpers",
+  "elm-mbt/charts/internal/many",
+  "elm-mbt/charts/internal/svg",
+  "elm-mbt/virtual_dom",
+}
+
+// Values
+pub fn[A, B, C] and_then(@many.Remodel[B, C], @many.Remodel[A, B]) -> @many.Remodel[A, C]
+
+pub fn[Data] any() -> @many.Remodel[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, @elm-mbt/charts/internal/item.Any]], @elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, @elm-mbt/charts/internal/item.Any]]]
+
+pub fn[A, B] apply(@many.Remodel[A, B], Array[A]) -> Array[B]
+
+pub fn[Data] bars() -> @many.Remodel[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, @elm-mbt/charts/internal/item.Any]], @elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, @svg.Bar]]]
+
+pub fn[Data, X] bins() -> @many.Remodel[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]], @elm-mbt/charts/internal/item.Rendered[(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]], Array[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]])]]
+
+pub fn[Data] dots() -> @many.Remodel[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, @elm-mbt/charts/internal/item.Any]], @elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, @svg.Dot]]]
+
+pub fn[A, B, X] filter((A) -> B?, Array[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[A, X]]]) -> Array[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[B, X]]]
+
+pub fn[X] get_bottom(@coordinates.Plane, @elm-mbt/charts/internal/item.Rendered[X]) -> @coordinates.Point
+
+pub fn[X] get_bottom_left(@coordinates.Plane, @elm-mbt/charts/internal/item.Rendered[X]) -> @coordinates.Point
+
+pub fn[X] get_bottom_right(@coordinates.Plane, @elm-mbt/charts/internal/item.Rendered[X]) -> @coordinates.Point
+
+pub fn[X] get_center(@coordinates.Plane, @elm-mbt/charts/internal/item.Rendered[X]) -> @coordinates.Point
+
+pub fn[Data, X] get_color(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]) -> String
+
+pub fn[Data, X] get_data(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]) -> Data
+
+pub fn[Data, X] get_datas(@elm-mbt/charts/internal/item.Rendered[(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]], Array[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]])]) -> Array[Data]
+
+pub fn[X] get_left(@coordinates.Plane, @elm-mbt/charts/internal/item.Rendered[X]) -> @coordinates.Point
+
+pub fn[X] get_limits(@elm-mbt/charts/internal/item.Rendered[X]) -> @coordinates.Position
+
+pub fn[Data, X] get_member(@elm-mbt/charts/internal/item.Rendered[(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]], Array[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]])]) -> @elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]
+
+pub fn[Data, X] get_members(@elm-mbt/charts/internal/item.Rendered[(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]], Array[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]])]) -> Array[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]]
+
+pub fn[Data, X] get_name(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]) -> String
+
+pub fn[Data, X] get_one_data(@elm-mbt/charts/internal/item.Rendered[(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]], Array[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]])]) -> Data
+
+pub fn[X] get_position(@coordinates.Plane, @elm-mbt/charts/internal/item.Rendered[X]) -> @coordinates.Position
+
+pub fn[X] get_right(@coordinates.Plane, @elm-mbt/charts/internal/item.Rendered[X]) -> @coordinates.Point
+
+pub fn[Data] get_size(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, @svg.Dot]]) -> Double
+
+pub fn[X] get_tooltip(@elm-mbt/charts/internal/item.Rendered[X]) -> Array[@virtual_dom.Node[@helpers.Never]]
+
+pub fn[Data, X] get_tooltip_value(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]) -> String
+
+pub fn[X] get_top(@coordinates.Plane, @elm-mbt/charts/internal/item.Rendered[X]) -> @coordinates.Point
+
+pub fn[X] get_top_left(@coordinates.Plane, @elm-mbt/charts/internal/item.Rendered[X]) -> @coordinates.Point
+
+pub fn[X] get_top_right(@coordinates.Plane, @elm-mbt/charts/internal/item.Rendered[X]) -> @coordinates.Point
+
+pub fn[Data, X] get_x(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]) -> Double
+
+pub fn[Data, X] get_x1(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]) -> Double
+
+pub fn[Data, X] get_x2(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]) -> Double
+
+pub fn[Data, X] get_y(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]) -> Double
+
+pub fn[Data, X] is_real(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]) -> Bool
+
+pub fn[Data, X] is_same(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]], @elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]) -> Bool
+
+pub fn[Data, X] named(Array[String]) -> @many.Remodel[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]], @elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]]
+
+pub fn[Data, X] real() -> @many.Remodel[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]], @elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]]
+
+pub fn[Data, X] same_x() -> @many.Remodel[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]], @elm-mbt/charts/internal/item.Rendered[(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]], Array[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]])]]
+
+pub fn[Data, X] stacks() -> @many.Remodel[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]], @elm-mbt/charts/internal/item.Rendered[(@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]], Array[@elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]])]]
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+pub using @elm-mbt/charts/internal/item {type Any}
+
+pub using @svg {type Bar}
+
+pub using @svg {type Dot}
+
+pub using @elm-mbt/charts/internal/item {type Rendered as Item}
+
+pub type Many[X] = @elm-mbt/charts/internal/item.Rendered[(X, Array[X])]
+
+pub type One[Data, X] = @elm-mbt/charts/internal/item.Rendered[@elm-mbt/charts/internal/item.OneMeta[Data, X]]
+
+pub using @elm-mbt/charts/internal/item {type OneMeta}
+
+pub using @coordinates {type Plane}
+
+pub using @coordinates {type Point}
+
+pub using @coordinates {type Position}
+
+pub using @many {type Remodel}
+
+pub using @elm-mbt/charts/internal/item {type Rendered}
+
+// Traits

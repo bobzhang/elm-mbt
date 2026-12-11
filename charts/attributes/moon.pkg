@@ -1,0 +1,11 @@
+import {
+  "elm-mbt/virtual_dom" @vd,
+  "elm-mbt/charts/internal/helpers",
+  "elm-mbt/charts/internal/coordinates" @coord,
+  "elm-mbt/charts/internal/svg" @isvg,
+  "elm-mbt/charts/internal/events" @ie,
+  "elm-mbt/charts/internal/config",
+  "elm-mbt/intervals/time",
+}
+
+supported_targets = "js+native+wasm"

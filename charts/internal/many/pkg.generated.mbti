@@ -1,0 +1,56 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/charts/internal/many"
+
+import {
+  "elm-mbt/charts/internal/coordinates",
+  "elm-mbt/charts/internal/item",
+  "elm-mbt/charts/internal/svg",
+}
+
+// Values
+pub fn[A, X, Y] and_then(Remodel[X, Y], Remodel[A, X]) -> Remodel[A, Y]
+
+pub fn[Data] any() -> Remodel[@item.Rendered[@item.OneMeta[Data, @item.Any]], @item.Rendered[@item.OneMeta[Data, @item.Any]]]
+
+pub fn[A, B] apply(Remodel[A, B], Array[A]) -> Array[B]
+
+pub fn[Data] bars() -> Remodel[@item.Rendered[@item.OneMeta[Data, @item.Any]], @item.Rendered[@item.OneMeta[Data, @svg.Bar]]]
+
+pub fn[Data, X] bins() -> Remodel[@item.Rendered[@item.OneMeta[Data, X]], @item.Rendered[(@item.Rendered[@item.OneMeta[Data, X]], Array[@item.Rendered[@item.OneMeta[Data, X]]])]]
+
+pub fn[Data] dots() -> Remodel[@item.Rendered[@item.OneMeta[Data, @item.Any]], @item.Rendered[@item.OneMeta[Data, @svg.Dot]]]
+
+pub fn[Data, X] generalize(@item.Rendered[(@item.Rendered[@item.OneMeta[Data, X]], Array[@item.Rendered[@item.OneMeta[Data, X]]])]) -> Array[@item.Rendered[@item.OneMeta[Data, @item.Any]]]
+
+pub fn[Data, X] get_data(@item.Rendered[(@item.Rendered[@item.OneMeta[Data, X]], Array[@item.Rendered[@item.OneMeta[Data, X]]])]) -> Data
+
+pub fn[Data, X] get_datas(@item.Rendered[(@item.Rendered[@item.OneMeta[Data, X]], Array[@item.Rendered[@item.OneMeta[Data, X]]])]) -> Array[Data]
+
+pub fn[X] get_member(@item.Rendered[(X, Array[X])]) -> X
+
+pub fn[X] get_members(@item.Rendered[(X, Array[X])]) -> Array[X]
+
+pub fn[A, B, X] map_data((A) -> B, @item.Rendered[(@item.Rendered[@item.OneMeta[A, X]], Array[@item.Rendered[@item.OneMeta[A, X]]])]) -> @item.Rendered[(@item.Rendered[@item.OneMeta[B, X]], Array[@item.Rendered[@item.OneMeta[B, X]]])]
+
+pub fn[Data, X] named(Array[String]) -> Remodel[@item.Rendered[@item.OneMeta[Data, X]], @item.Rendered[@item.OneMeta[Data, X]]]
+
+pub fn[Data, X] real() -> Remodel[@item.Rendered[@item.OneMeta[Data, X]], @item.Rendered[@item.OneMeta[Data, X]]]
+
+pub fn[Data, X] same_x() -> Remodel[@item.Rendered[@item.OneMeta[Data, X]], @item.Rendered[(@item.Rendered[@item.OneMeta[Data, X]], Array[@item.Rendered[@item.OneMeta[Data, X]]])]]
+
+pub fn[Data, X] stacks() -> Remodel[@item.Rendered[@item.OneMeta[Data, X]], @item.Rendered[(@item.Rendered[@item.OneMeta[Data, X]], Array[@item.Rendered[@item.OneMeta[Data, X]]])]]
+
+pub fn[X] to_group(@item.Rendered[X], Array[@item.Rendered[X]]) -> @item.Rendered[(@item.Rendered[X], Array[@item.Rendered[X]])]
+
+// Errors
+
+// Types and methods
+pub(all) struct Remodel[A, B] {
+  to_position : (B) -> @coordinates.Position
+  func : (Array[A]) -> Array[B]
+}
+
+// Type aliases
+pub type Many[X] = @item.Rendered[(X, Array[X])]
+
+// Traits

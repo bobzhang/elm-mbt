@@ -1,0 +1,72 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/charts/internal/helpers"
+
+// Values
+pub fn[C] apply(Array[(C) -> C], C) -> C
+
+pub let blue : String
+
+pub let brown : String
+
+pub fn clamp(Double, Double, Double) -> Double
+
+pub let coral : String
+
+pub let dark_blue : String
+
+pub let dark_gray : String
+
+pub let dark_yellow : String
+
+pub fn float_to_string(Double) -> String
+
+pub fn fmax(Double, Double) -> Double
+
+pub fn fmin(Double, Double) -> Double
+
+pub fn[A] gather_with((A, A) -> Bool, Array[A]) -> Array[(A, Array[A])]
+
+pub let gray : String
+
+pub let green : String
+
+pub let label_gray : String
+
+pub let magenta : String
+
+pub let mint : String
+
+pub let moss : String
+
+pub fn[A] never(Never) -> A
+
+pub fn[C] no_change(C) -> C
+
+pub let orange : String
+
+pub let pink : String
+
+pub let purple : String
+
+pub let red : String
+
+pub fn[A] to_default(A, Array[A], Int32) -> A
+
+pub fn to_default_color(Int32) -> String
+
+pub let turquoise : String
+
+pub fn[A, B] with_surround(Array[A], (Int32, A?, A, A?) -> B) -> Array[B]
+
+pub let yellow : String
+
+// Errors
+
+// Types and methods
+pub enum Never {
+}
+
+// Type aliases
+pub type Attribute[C] = (C) -> C
+
+// Traits

@@ -1,0 +1,28 @@
+import {
+  "elm-mbt/virtual_dom" @vd,
+  "elm-mbt/svg" @s,
+  "elm-mbt/svg/attributes" @sa,
+  "elm-mbt/charts/internal/helpers",
+  "elm-mbt/charts/internal/coordinates" @coord,
+  "elm-mbt/charts/internal/property" @p,
+  "elm-mbt/charts/internal/svg" @isvg,
+  "elm-mbt/charts/internal/item" @i,
+  "elm-mbt/charts/internal/many" @m,
+  "elm-mbt/charts/internal/config",
+  "elm-mbt/charts/internal/produce",
+  "elm-mbt/charts/internal/legend",
+  "elm-mbt/charts/attributes" @ca,
+  "elm-mbt/charts/item" @ci,
+  "elm-mbt/charts/svg" @cs,
+}
+
+supported_targets = "js+native+wasm"
+
+import {
+  "elm-mbt/charts/attributes" @ca,
+  "elm-mbt/charts/events" @ce,
+  "elm-mbt/charts/item" @ci,
+  "elm-mbt/svg" @s,
+  "elm-mbt/virtual_dom" @vd,
+  "elm-mbt/intervals/time",
+} for "test"

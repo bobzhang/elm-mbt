@@ -1,0 +1,9 @@
+import {
+  "elm-mbt/charts/internal/helpers",
+  "elm-mbt/charts/internal/property" @p,
+  "elm-mbt/charts/internal/svg" @isvg,
+  "elm-mbt/charts/internal/config",
+  "elm-mbt/charts/attributes" @ca,
+}
+
+supported_targets = "js+native+wasm"

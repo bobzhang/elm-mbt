@@ -1,0 +1,53 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/charts/internal/events"
+
+import {
+  "elm-mbt/charts/internal/coordinates",
+  "elm-mbt/charts/internal/item",
+  "elm-mbt/charts/internal/many",
+}
+
+// Values
+pub fn[Data, R] get_all_within(Double, @many.Remodel[@item.Rendered[@item.OneMeta[Data, @item.Any]], @item.Rendered[R]]) -> Decoder[Data, Array[@item.Rendered[R]]]
+
+pub fn[Data] get_coords() -> Decoder[Data, @coordinates.Point]
+
+pub fn[Data, Msg] get_custom((Array[@item.Rendered[@item.OneMeta[Data, @item.Any]]], @coordinates.Plane, @coordinates.Plane, @coordinates.Point) -> Msg) -> Decoder[Data, Msg]
+
+pub fn[Data, R] get_nearest(@many.Remodel[@item.Rendered[@item.OneMeta[Data, @item.Any]], @item.Rendered[R]]) -> Decoder[Data, Array[@item.Rendered[R]]]
+
+pub fn[Data, R] get_nearest_and_nearby(Double, @many.Remodel[@item.Rendered[@item.OneMeta[Data, @item.Any]], @item.Rendered[R]]) -> Decoder[Data, (Array[@item.Rendered[R]], Array[@item.Rendered[R]])]
+
+pub fn[Data, R] get_nearest_within(Double, @many.Remodel[@item.Rendered[@item.OneMeta[Data, @item.Any]], @item.Rendered[R]]) -> Decoder[Data, Array[@item.Rendered[R]]]
+
+pub fn[Data, R] get_nearest_within_x(Double, @many.Remodel[@item.Rendered[@item.OneMeta[Data, @item.Any]], @item.Rendered[R]]) -> Decoder[Data, Array[@item.Rendered[R]]]
+
+pub fn[Data, R] get_nearest_x(@many.Remodel[@item.Rendered[@item.OneMeta[Data, @item.Any]], @item.Rendered[R]]) -> Decoder[Data, Array[@item.Rendered[R]]]
+
+pub fn[Data] get_offset() -> Decoder[Data, @coordinates.Point]
+
+pub fn[Data] get_svg_coords() -> Decoder[Data, @coordinates.Point]
+
+pub fn[Data, A, Msg] map((A) -> Msg, Decoder[Data, A]) -> Decoder[Data, Msg]
+
+pub fn[Data, A, B, Msg] map2((A, B) -> Msg, Decoder[Data, A], Decoder[Data, B]) -> Decoder[Data, Msg]
+
+pub fn[Data, A, B, C, Msg] map3((A, B, C) -> Msg, Decoder[Data, A], Decoder[Data, B], Decoder[Data, C]) -> Decoder[Data, Msg]
+
+pub fn[Data, A, B, C, D, Msg] map4((A, B, C, D) -> Msg, Decoder[Data, A], Decoder[Data, B], Decoder[Data, C], Decoder[Data, D]) -> Decoder[Data, Msg]
+
+// Errors
+
+// Types and methods
+pub(all) struct Decoder[Data, Msg] {
+  run : (Array[@item.Rendered[@item.OneMeta[Data, @item.Any]]], @coordinates.Plane, @coordinates.Plane, @coordinates.Point) -> Msg
+}
+
+pub(all) struct Event[Data, Msg] {
+  name : String
+  decoder : Decoder[Data, Msg]
+}
+
+// Type aliases
+
+// Traits

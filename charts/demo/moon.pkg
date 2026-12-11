@@ -1,0 +1,15 @@
+import {
+  "elm-mbt/virtual_dom" @vd,
+  "elm-mbt/html" @h,
+  "elm-mbt/html/attributes" @ha,
+  "elm-mbt/charts" @chart,
+  "elm-mbt/charts/attributes" @ca,
+  "elm-mbt/charts/events" @ce,
+  "elm-mbt/charts/item" @ci,
+  "moonbit-community/rabbita",
+  "moonbit-community/rabbita/cmd",
+}
+
+supported_targets = "js"
+
+pkgtype(kind: "executable")

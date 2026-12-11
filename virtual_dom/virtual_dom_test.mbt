@@ -215,6 +215,21 @@ test "repeated classes are joined, param is void" {
 }
 
 ///|
+test "style attribute and style declarations merge" {
+  let view : @virtual_dom.Node[Msg] = @virtual_dom.node(
+    "div",
+    [
+      @virtual_dom.attribute("style", "color: red"),
+      @virtual_dom.style("margin", "0"),
+    ],
+    [],
+  )
+  inspect(view.to_string(), content=(
+    #|<div style="color: red; margin: 0"></div>
+  ))
+}
+
+///|
 test "keyed nodes render their children in order" {
   let view : @virtual_dom.Node[Msg] = @virtual_dom.keyed_node("ul", [], [
     ("b", @virtual_dom.node("li", [], [@virtual_dom.text("B")])),

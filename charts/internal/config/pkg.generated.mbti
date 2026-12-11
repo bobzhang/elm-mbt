@@ -1,0 +1,154 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/charts/internal/config"
+
+import {
+  "elm-mbt/charts/internal/coordinates",
+  "elm-mbt/charts/internal/events",
+  "elm-mbt/charts/internal/helpers",
+  "elm-mbt/charts/internal/svg",
+  "elm-mbt/virtual_dom",
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn[Data] default_bars() -> Bars[Data]
+
+pub fn[Data, Msg] default_container() -> Container[Data, Msg]
+
+// Errors
+
+// Types and methods
+pub(all) struct AxisConfig {
+  limits : Array[(@coordinates.Axis) -> @coordinates.Axis]
+  pinned : (@coordinates.Axis) -> Double
+  arrow : Bool
+  color : String
+  width : Double
+  attrs : Array[@virtual_dom.Attribute[@helpers.Never]]
+}
+
+pub(all) struct Bars[Data] {
+  spacing : Double
+  margin : Double
+  round_top : Double
+  round_bottom : Double
+  grouped : Bool
+  grid : Bool
+  x1 : ((Data) -> Double)?
+  x2 : ((Data) -> Double)?
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Box {
+  top : Double
+  bottom : Double
+  left : Double
+  right : Double
+}
+
+pub(all) struct Container[Data, Msg] {
+  width : Double
+  height : Double
+  margin : Box
+  padding : Box
+  viewport : @svg.Viewport?
+  range : Array[(@coordinates.Axis) -> @coordinates.Axis]
+  domain : Array[(@coordinates.Axis) -> @coordinates.Axis]
+  events : Array[@events.Event[Data, Msg]]
+  html_attrs : Array[@virtual_dom.Attribute[@helpers.Never]]
+  attrs : Array[@virtual_dom.Attribute[@helpers.Never]]
+}
+
+pub(all) struct Grid {
+  color : String
+  width : Double
+  dot_grid : Bool
+  dashed : Array[Double]
+}
+
+pub(all) struct ItemLabel[A] {
+  x_off : Double
+  y_off : Double
+  border : String
+  border_width : Double
+  font_size : Int32?
+  color : String
+  anchor : @svg.Anchor?
+  rotate : Double
+  uppercase : Bool
+  attrs : Array[@virtual_dom.Attribute[@helpers.Never]]
+  ellipsis : @svg.Ellipsis?
+  position : (@coordinates.Plane, A) -> @coordinates.Point
+  hide_overflow : Bool
+  format : ((A) -> String)?
+}
+
+pub(all) struct LabelConfig {
+  x : Double
+  y : Double
+  x_off : Double
+  y_off : Double
+  border : String
+  border_width : Double
+  font_size : Int32?
+  color : String
+  anchor : @svg.Anchor?
+  rotate : Double
+  uppercase : Bool
+  flip : Bool
+  grid : Bool
+  hide_overflow : Bool
+  attrs : Array[@virtual_dom.Attribute[@helpers.Never]]
+  ellipsis : @svg.Ellipsis?
+}
+
+pub(all) struct Labels {
+  color : String
+  pinned : (@coordinates.Axis) -> Double
+  limits : Array[(@coordinates.Axis) -> @coordinates.Axis]
+  x_off : Double
+  y_off : Double
+  flip : Bool
+  amount : Int32
+  anchor : @svg.Anchor?
+  generate : @svg.TickType
+  font_size : Int32?
+  uppercase : Bool
+  format : ((Double) -> String)?
+  rotate : Double
+  grid : Bool
+  hide_overflow : Bool
+  attrs : Array[@virtual_dom.Attribute[@helpers.Never]]
+  ellipsis : @svg.Ellipsis?
+}
+
+pub(all) struct Scale {
+  range : Array[(@coordinates.Axis) -> @coordinates.Axis]
+  domain : Array[(@coordinates.Axis) -> @coordinates.Axis]
+}
+
+pub(all) struct TickConfig {
+  x : Double
+  y : Double
+  color : String
+  width : Double
+  length : Double
+  flip : Bool
+  grid : Bool
+}
+
+pub(all) struct Ticks {
+  color : String
+  height : Double
+  width : Double
+  pinned : (@coordinates.Axis) -> Double
+  limits : Array[(@coordinates.Axis) -> @coordinates.Axis]
+  amount : Int32
+  flip : Bool
+  grid : Bool
+  generate : @svg.TickType
+}
+
+// Type aliases
+
+// Traits

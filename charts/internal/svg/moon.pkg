@@ -1,0 +1,21 @@
+import {
+  "elm-mbt/virtual_dom" @vd,
+  "elm-mbt/svg" @s,
+  "elm-mbt/svg/attributes" @sa,
+  "elm-mbt/html" @h,
+  "elm-mbt/html/attributes" @ha,
+  "elm-mbt/charts/internal/helpers",
+  "elm-mbt/charts/internal/coordinates" @coord,
+  "elm-mbt/charts/internal/commands" @c,
+  "elm-mbt/charts/internal/interpolation",
+  "moonbitlang/core/math",
+  "elm-mbt/intervals",
+  "elm-mbt/intervals/time",
+  "moonbitlang/core/cmp",
+}
+
+supported_targets = "js+native+wasm"
+
+import {
+  "elm-mbt/virtual_dom" @vd,
+} for "test"

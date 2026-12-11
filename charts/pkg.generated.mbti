@@ -1,0 +1,208 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/charts"
+
+import {
+  "elm-mbt/charts/internal/config",
+  "elm-mbt/charts/internal/coordinates",
+  "elm-mbt/charts/internal/helpers",
+  "elm-mbt/charts/internal/item",
+  "elm-mbt/charts/internal/many",
+  "elm-mbt/charts/internal/property",
+  "elm-mbt/charts/internal/svg",
+  "elm-mbt/intervals",
+  "elm-mbt/intervals/time",
+  "elm-mbt/virtual_dom",
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn[Data : Eq, Inter, Deco, X] amongst(@property.Property[Data, Inter, Deco], Array[@item.Rendered[@item.OneMeta[Data, X]]], (Data) -> Array[(Deco) -> Deco]) -> @property.Property[Data, Inter, Deco]
+
+pub fn[Data] bar((Data) -> Double, attrs? : Array[(@svg.Bar) -> @svg.Bar]) -> @property.Property[Data, Unit, @svg.Bar]
+
+pub fn[Data, Msg] bar_labels(attrs? : Array[(@config.ItemLabel[@item.Rendered[@item.OneMeta[Data, @svg.Bar]]]) -> @config.ItemLabel[@item.Rendered[@item.OneMeta[Data, @svg.Bar]]]]) -> Element[Data, Msg]
+
+pub fn[Data] bar_maybe((Data) -> Double?, attrs? : Array[(@svg.Bar) -> @svg.Bar]) -> @property.Property[Data, Unit, @svg.Bar]
+
+pub fn[Data, Msg] bars(Array[Data], Array[@property.Property[Data, Unit, @svg.Bar]], attrs? : Array[(@config.Bars[Data]) -> @config.Bars[Data]]) -> Element[Data, Msg]
+
+pub fn[Data, A, Msg] bars_map(Array[Data], (Data) -> A, Array[@property.Property[Data, Unit, @svg.Bar]], attrs? : Array[(@config.Bars[Data]) -> @config.Bars[Data]]) -> Element[A, Msg]
+
+pub fn[Data, Msg] bin_labels((Data) -> String, attrs? : Array[(@config.ItemLabel[@item.Rendered[(@item.Rendered[@item.OneMeta[Data, @svg.Bar]], Array[@item.Rendered[@item.OneMeta[Data, @svg.Bar]]])]]) -> @config.ItemLabel[@item.Rendered[(@item.Rendered[@item.OneMeta[Data, @svg.Bar]], Array[@item.Rendered[@item.OneMeta[Data, @svg.Bar]]])]]]) -> Element[Data, Msg]
+
+pub fn[Data] binned(Array[Data], Double, (Data) -> Double) -> Array[Bin[Data]]
+
+pub fn[Data, Msg] chart(attrs? : Array[(@config.Container[Data, Msg]) -> @config.Container[Data, Msg]], Array[Element[Data, Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Data, Msg] chart_and_plane(attrs? : Array[(@config.Container[Data, Msg]) -> @config.Container[Data, Msg]], Array[Element[Data, Msg]]) -> (@virtual_dom.Node[Msg], @coordinates.Plane)
+
+pub fn[Data, Msg] custom(name~ : String, color~ : String, position~ : @coordinates.Position, format~ : (Data) -> String, data~ : Data, render~ : (@coordinates.Plane) -> @virtual_dom.Node[@helpers.Never]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] dot_labels(attrs? : Array[(@config.ItemLabel[@item.Rendered[@item.OneMeta[Data, @svg.Dot]]]) -> @config.ItemLabel[@item.Rendered[@item.OneMeta[Data, @svg.Dot]]]]) -> Element[Data, Msg]
+
+pub fn[A, Data, Msg] each(Array[A], (@coordinates.Plane, A) -> Array[Element[Data, Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] each_bar((@coordinates.Plane, @item.Rendered[@item.OneMeta[Data, @svg.Bar]]) -> Array[Element[Data, Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] each_bin((@coordinates.Plane, @item.Rendered[(@item.Rendered[@item.OneMeta[Data, @item.Any]], Array[@item.Rendered[@item.OneMeta[Data, @item.Any]]])]) -> Array[Element[Data, Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, A, Msg] each_custom(@many.Remodel[@item.Rendered[@item.OneMeta[Data, @item.Any]], A], (@coordinates.Plane, A) -> Array[Element[Data, Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] each_dot((@coordinates.Plane, @item.Rendered[@item.OneMeta[Data, @svg.Dot]]) -> Array[Element[Data, Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] each_item((@coordinates.Plane, @item.Rendered[@item.OneMeta[Data, @item.Any]]) -> Array[Element[Data, Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] each_stack((@coordinates.Plane, @item.Rendered[(@item.Rendered[@item.OneMeta[Data, @item.Any]], Array[@item.Rendered[@item.OneMeta[Data, @item.Any]]])]) -> Array[Element[Data, Msg]]) -> Element[Data, Msg]
+
+pub let floats : @svg.Generator[Double]
+
+pub fn[Data, Inter, Deco] format(@property.Property[Data, Inter, Deco], (Double) -> String) -> @property.Property[Data, Inter, Deco]
+
+pub fn[Data, Inter, Deco] format_maybe(@property.Property[Data, Inter, Deco], (Double?) -> String) -> @property.Property[Data, Inter, Deco]
+
+pub fn[A, Data, Msg] generate(Int32, @svg.Generator[A], (@coordinates.Plane) -> @coordinates.Axis, attrs? : Array[(@coordinates.Axis) -> @coordinates.Axis], (@coordinates.Plane, A) -> Array[Element[Data, Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] grid(attrs? : Array[(@config.Grid) -> @config.Grid]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] html((@coordinates.Plane) -> @virtual_dom.Node[Msg]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] html_at((@coordinates.Axis) -> Double, (@coordinates.Axis) -> Double, Double, Double, attrs? : Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> Element[Data, Msg]
+
+pub fn[Data] interpolated((Data) -> Double, attrs? : Array[(@svg.Interpolation) -> @svg.Interpolation], dots? : Array[(@svg.Dot) -> @svg.Dot]) -> @property.Property[Data, @svg.Interpolation, @svg.Dot]
+
+pub fn[Data] interpolated_maybe((Data) -> Double?, attrs? : Array[(@svg.Interpolation) -> @svg.Interpolation], dots? : Array[(@svg.Dot) -> @svg.Dot]) -> @property.Property[Data, @svg.Interpolation, @svg.Dot]
+
+pub let ints : @svg.Generator[Int32]
+
+pub fn[Data, Msg] label(attrs? : Array[(@svg.Label) -> @svg.Label], Array[@virtual_dom.Node[Msg]], @coordinates.Point) -> Element[Data, Msg]
+
+pub fn[Data, Msg] label_at((@coordinates.Axis) -> Double, (@coordinates.Axis) -> Double, attrs? : Array[(@svg.Label) -> @svg.Label], Array[@virtual_dom.Node[Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] legends_at((@coordinates.Axis) -> Double, (@coordinates.Axis) -> Double, attrs? : Array[(@svg.Legends) -> @svg.Legends], legend? : Array[(@svg.Legend) -> @svg.Legend]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] line(attrs? : Array[(@svg.Line) -> @svg.Line]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] list(Array[Element[Data, Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, Inter, Deco] named(@property.Property[Data, Inter, Deco], String) -> @property.Property[Data, Inter, Deco]
+
+pub fn[Data, Msg] none() -> Element[Data, Msg]
+
+pub fn[Data, X, Msg] product_label(attrs? : Array[(@config.ItemLabel[@item.Rendered[@item.OneMeta[Data, X]]]) -> @config.ItemLabel[@item.Rendered[@item.OneMeta[Data, X]]]], @item.Rendered[@item.OneMeta[Data, X]]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] rect(attrs? : Array[(@svg.Rect) -> @svg.Rect]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] scale(attrs? : Array[(@config.Scale) -> @config.Scale], Array[Element[Data, Msg]]) -> Element[Data, Msg]
+
+pub fn[Data] scatter((Data) -> Double, attrs? : Array[(@svg.Dot) -> @svg.Dot]) -> @property.Property[Data, @svg.Interpolation, @svg.Dot]
+
+pub fn[Data] scatter_maybe((Data) -> Double?, attrs? : Array[(@svg.Dot) -> @svg.Dot]) -> @property.Property[Data, @svg.Interpolation, @svg.Dot]
+
+pub fn[Data, Msg] series(Array[Data], (Data) -> Double, Array[@property.Property[Data, @svg.Interpolation, @svg.Dot]]) -> Element[Data, Msg]
+
+pub fn[Data, A, Msg] series_map(Array[Data], (Data) -> A, (Data) -> Double, Array[@property.Property[Data, @svg.Interpolation, @svg.Dot]]) -> Element[A, Msg]
+
+pub fn[Data, Inter, Deco] stacked(Array[@property.Property[Data, Inter, Deco]]) -> @property.Property[Data, Inter, Deco]
+
+pub fn[Data, Msg] svg((@coordinates.Plane) -> @virtual_dom.Node[Msg]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] svg_at((@coordinates.Axis) -> Double, (@coordinates.Axis) -> Double, Double, Double, Array[@virtual_dom.Node[Msg]]) -> Element[Data, Msg]
+
+pub fn times(@time.Zone) -> @svg.Generator[@intervals.Time]
+
+pub fn[X, Data, Msg] tooltip(@item.Rendered[X], attrs? : Array[(@svg.Tooltip) -> @svg.Tooltip], html_attrs? : Array[@virtual_dom.Attribute[@helpers.Never]], content? : Array[@virtual_dom.Node[@helpers.Never]]) -> Element[Data, Msg]
+
+pub fn[Data, Inter, Deco] variation(@property.Property[Data, Inter, Deco], (Int32, Data) -> Array[(Deco) -> Deco]) -> @property.Property[Data, Inter, Deco]
+
+pub fn[Data, Msg] with_bars((@coordinates.Plane, Array[@item.Rendered[@item.OneMeta[Data, @svg.Bar]]]) -> Array[Element[Data, Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] with_bins((@coordinates.Plane, Array[@item.Rendered[(@item.Rendered[@item.OneMeta[Data, @item.Any]], Array[@item.Rendered[@item.OneMeta[Data, @item.Any]]])]]) -> Array[Element[Data, Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] with_dots((@coordinates.Plane, Array[@item.Rendered[@item.OneMeta[Data, @svg.Dot]]]) -> Array[Element[Data, Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] with_items((@coordinates.Plane, Array[@item.Rendered[@item.OneMeta[Data, @item.Any]]]) -> Array[Element[Data, Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] with_plane((@coordinates.Plane) -> Array[Element[Data, Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] with_stacks((@coordinates.Plane, Array[@item.Rendered[(@item.Rendered[@item.OneMeta[Data, @item.Any]], Array[@item.Rendered[@item.OneMeta[Data, @item.Any]]])]]) -> Array[Element[Data, Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] x_axis(attrs? : Array[(@config.AxisConfig) -> @config.AxisConfig]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] x_label(attrs? : Array[(@config.LabelConfig) -> @config.LabelConfig], inner? : Array[@virtual_dom.Node[Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] x_labels(attrs? : Array[(@config.Labels) -> @config.Labels]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] x_tick(attrs? : Array[(@config.TickConfig) -> @config.TickConfig]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] x_ticks(attrs? : Array[(@config.Ticks) -> @config.Ticks]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] y_axis(attrs? : Array[(@config.AxisConfig) -> @config.AxisConfig]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] y_label(attrs? : Array[(@config.LabelConfig) -> @config.LabelConfig], inner? : Array[@virtual_dom.Node[Msg]]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] y_labels(attrs? : Array[(@config.Labels) -> @config.Labels]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] y_tick(attrs? : Array[(@config.TickConfig) -> @config.TickConfig]) -> Element[Data, Msg]
+
+pub fn[Data, Msg] y_ticks(attrs? : Array[(@config.Ticks) -> @config.Ticks]) -> Element[Data, Msg]
+
+// Errors
+
+// Types and methods
+pub(all) struct Bin[Data] {
+  bin : Double
+  data : Array[Data]
+}
+
+pub struct Element[Data, Msg] {
+  // private fields
+}
+
+#derive(@debug.Debug)
+pub(all) struct TickValues {
+  x_axis : Array[Double]
+  y_axis : Array[Double]
+  xs : Array[Double]
+  ys : Array[Double]
+}
+
+// Type aliases
+pub using @coordinates {type Axis}
+
+pub using @config {type AxisConfig}
+
+pub using @config {type Bars}
+
+pub using @config {type Box}
+
+pub using @config {type Container}
+
+pub using @svg {type Generator}
+
+pub using @config {type Grid}
+
+pub using @virtual_dom {type Node as Html}
+
+pub using @config {type ItemLabel}
+
+pub using @config {type LabelConfig}
+
+pub using @config {type Labels}
+
+pub using @coordinates {type Plane}
+
+pub using @coordinates {type Point}
+
+pub using @coordinates {type Position}
+
+pub using @property {type Property}
+
+pub using @config {type Scale}
+
+pub using @virtual_dom {type Node as Svg}
+
+pub using @config {type TickConfig}
+
+pub using @config {type Ticks}
+
+// Traits

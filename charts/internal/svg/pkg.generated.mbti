@@ -1,0 +1,389 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/charts/internal/svg"
+
+import {
+  "elm-mbt/charts/internal/commands",
+  "elm-mbt/charts/internal/coordinates",
+  "elm-mbt/charts/internal/helpers",
+  "elm-mbt/intervals",
+  "elm-mbt/intervals/time",
+  "elm-mbt/virtual_dom",
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn[Data, Msg] area(@coordinates.Plane, (Data) -> Double, ((Data) -> Double?)?, (Data) -> Double?, Interpolation, Array[Data]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] arrow(@coordinates.Plane, Arrow, @coordinates.Point) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] bar(@coordinates.Plane, Bar, @coordinates.Position) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] bar_legend(Legend, Bar) -> @virtual_dom.Node[Msg]
+
+pub fn bounding_client_rect(@virtual_dom.Value) -> Rectangle?
+
+pub fn closest_to_zero(@coordinates.Plane) -> Double
+
+pub fn[Msg] container(@coordinates.Plane, Container[Msg], Array[@virtual_dom.Node[Msg]], Array[@virtual_dom.Node[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn decode_position(@virtual_dom.Value) -> Rectangle?
+
+pub fn[Msg] decoder(@coordinates.Plane, (@coordinates.Plane, @coordinates.Plane, @coordinates.Point) -> Msg) -> (@virtual_dom.Value) -> Msg?
+
+pub fn default_area() -> Interpolation
+
+pub fn default_arrow() -> Arrow
+
+pub fn default_bar() -> Bar
+
+pub fn default_bar_legend() -> Legend
+
+pub fn[Msg] default_container() -> Container[Msg]
+
+pub fn default_dot() -> Dot
+
+pub fn default_interpolation() -> Interpolation
+
+pub fn default_label() -> Label
+
+pub fn default_legends() -> Legends
+
+pub fn default_line() -> Line
+
+pub fn default_line_legend() -> Legend
+
+pub fn default_rect() -> Rect
+
+pub fn default_tick() -> Tick
+
+pub fn default_tooltip() -> Tooltip
+
+pub fn[Data, Msg] dot(@coordinates.Plane, (Data) -> Double, (Data) -> Double, Dot, Data) -> @virtual_dom.Node[Msg]
+
+pub let floats : Generator[Double]
+
+pub fn format_full_date(@time.Zone, @time.Posix) -> String
+
+pub fn format_full_time(@time.Zone, @time.Posix) -> String
+
+pub fn format_time(@time.Zone, @intervals.Time) -> String
+
+pub fn from_cartesian(@coordinates.Plane, @coordinates.Point) -> @coordinates.Point
+
+pub fn from_svg(@coordinates.Plane, @coordinates.Point) -> @coordinates.Point
+
+pub fn[A] generate(Int32, Generator[A], @coordinates.Axis) -> Array[A]
+
+pub fn[A] get_all_within(Double, (A) -> @coordinates.Position, Array[A], @coordinates.Plane, @coordinates.Plane, @coordinates.Point) -> Array[A]
+
+pub fn[A] get_nearest((A) -> @coordinates.Position, Array[A], @coordinates.Plane, @coordinates.Plane, @coordinates.Point) -> Array[A]
+
+pub fn[A] get_nearest_and_nearby(Double, (A) -> @coordinates.Position, Array[A], @coordinates.Plane, @coordinates.Plane, @coordinates.Point) -> (Array[A], Array[A])
+
+pub fn[A] get_nearest_within(Double, (A) -> @coordinates.Position, Array[A], @coordinates.Plane, @coordinates.Plane, @coordinates.Point) -> Array[A]
+
+pub fn[A] get_nearest_within_x(Double, (A) -> @coordinates.Position, Array[A], @coordinates.Plane, @coordinates.Plane, @coordinates.Point) -> Array[A]
+
+pub fn[A] get_nearest_x((A) -> @coordinates.Position, Array[A], @coordinates.Plane, @coordinates.Plane, @coordinates.Point) -> Array[A]
+
+pub fn[Data, Msg] interpolation(@coordinates.Plane, (Data) -> Double, (Data) -> Double?, Interpolation, Array[Data]) -> @virtual_dom.Node[Msg]
+
+pub let ints : Generator[Int32]
+
+pub fn is_within_plane(@coordinates.Plane, Double, Double) -> Bool
+
+pub fn[Msg] label(@coordinates.Plane, Label, Array[@virtual_dom.Node[Msg]], @coordinates.Point) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] legends_at(@coordinates.Plane, Double, Double, Legends, Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn length_in_cartesian_x(@coordinates.Plane, Double) -> Double
+
+pub fn length_in_cartesian_y(@coordinates.Plane, Double) -> Double
+
+pub fn length_in_svg_x(@coordinates.Plane, Double) -> Double
+
+pub fn length_in_svg_y(@coordinates.Plane, Double) -> Double
+
+pub fn[Msg] line(@coordinates.Plane, Line) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] line_legend(Legend, Interpolation, Dot) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] never_attrs(Array[@virtual_dom.Attribute[@helpers.Never]]) -> Array[@virtual_dom.Attribute[Msg]]
+
+pub fn[Msg] never_node(@virtual_dom.Node[@helpers.Never]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] position(@coordinates.Plane, Double, Double, Double, Double, Double) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] position_html(@coordinates.Plane, Double, Double, Double, Double, Array[@virtual_dom.Attribute[Msg]], Array[@virtual_dom.Node[Msg]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] rect(@coordinates.Plane, Rect) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] tick(@coordinates.Plane, Tick, Bool, @coordinates.Point) -> @virtual_dom.Node[Msg]
+
+pub fn times(@time.Zone) -> Generator[@intervals.Time]
+
+pub fn[Data] to_commands(Method, (Data) -> Double, (Data) -> Double?, Array[Data]) -> Array[(@coordinates.Point, Array[@commands.Command], @coordinates.Point)]
+
+pub fn[Msg] to_pattern(String, Design) -> (@virtual_dom.Node[Msg], String)
+
+pub fn to_radius(Double, Shape) -> Double
+
+pub fn[Msg] tooltip(@coordinates.Plane, @coordinates.Position, Tooltip, Array[@virtual_dom.Attribute[@helpers.Never]], Array[@virtual_dom.Node[@helpers.Never]]) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] within_chart_area(@coordinates.Plane) -> @virtual_dom.Attribute[Msg]
+
+pub fn[Msg] x_tick(@coordinates.Plane, Tick, @coordinates.Point) -> @virtual_dom.Node[Msg]
+
+pub fn[Msg] y_tick(@coordinates.Plane, Tick, @coordinates.Point) -> @virtual_dom.Node[Msg]
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub(all) enum Alignment {
+  Row
+  Column
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) enum Anchor {
+  End
+  Start
+  Middle
+}
+
+pub(all) struct Arrow {
+  x_off : Double
+  y_off : Double
+  color : String
+  width : Double
+  length : Double
+  rotate : Double
+  attrs : Array[@virtual_dom.Attribute[@helpers.Never]]
+}
+
+pub(all) struct Bar {
+  round_top : Double
+  round_bottom : Double
+  color : String
+  border : String
+  border_width : Double
+  opacity : Double
+  design : Design?
+  attrs : Array[@virtual_dom.Attribute[@helpers.Never]]
+  highlight : Double
+  highlight_width : Double
+  highlight_color : String
+}
+
+pub(all) struct Container[Msg] {
+  attrs : Array[@virtual_dom.Attribute[Msg]]
+  html_attrs : Array[@virtual_dom.Attribute[Msg]]
+  viewport : Viewport?
+  events : Array[Event[Msg]]
+}
+
+pub(all) enum Design {
+  Striped(Array[(Pattern) -> Pattern])
+  Dotted(Array[(Pattern) -> Pattern])
+  Gradient(Array[String])
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) enum Direction {
+  Top
+  Left
+  Right
+  Bottom
+  LeftOrRight
+  TopOrBottom
+}
+
+pub(all) struct Dot {
+  color : String
+  opacity : Double
+  size : Double
+  border : String
+  border_width : Double
+  border_opacity : Double
+  highlight : Double
+  highlight_width : Double
+  highlight_color : String
+  shape : Shape?
+  hide_overflow : Bool
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Ellipsis {
+  width : Double
+  height : Double
+}
+
+pub(all) struct Event[Msg] {
+  name : String
+  handler : (@coordinates.Plane, @coordinates.Plane, @coordinates.Point) -> Msg
+}
+
+pub(all) struct Generator[A] {
+  run : (Int32, @coordinates.Axis) -> Array[A]
+}
+
+pub(all) struct Interpolation {
+  method_ : Method?
+  color : String
+  width : Double
+  opacity : Double
+  design : Design?
+  dashed : Array[Double]
+  attrs : Array[@virtual_dom.Attribute[@helpers.Never]]
+}
+
+pub(all) struct Label {
+  x_off : Double
+  y_off : Double
+  border : String
+  border_width : Double
+  font_size : Int32?
+  color : String
+  anchor : Anchor?
+  rotate : Double
+  uppercase : Bool
+  hide_overflow : Bool
+  attrs : Array[@virtual_dom.Attribute[@helpers.Never]]
+  ellipsis : Ellipsis?
+}
+
+pub(all) struct Legend {
+  x_off : Double
+  y_off : Double
+  width : Double
+  height : Double
+  font_size : Int32?
+  color : String
+  spacing : Double
+  title : String
+  html_attrs : Array[@virtual_dom.Attribute[@helpers.Never]]
+}
+
+pub(all) struct Legends {
+  alignment : Alignment
+  anchor : Anchor?
+  x_off : Double
+  y_off : Double
+  spacing : Double
+  background : String
+  border : String
+  border_width : Double
+  html_attrs : Array[@virtual_dom.Attribute[@helpers.Never]]
+}
+
+pub(all) struct Line {
+  x1 : Double?
+  x2 : Double?
+  y1 : Double?
+  y2 : Double?
+  x2_svg : Double?
+  y2_svg : Double?
+  x_off : Double
+  y_off : Double
+  tick_length : Double
+  tick_direction : Double
+  color : String
+  width : Double
+  dashed : Array[Double]
+  opacity : Double
+  break_ : Bool
+  flip : Bool
+  hide_overflow : Bool
+  attrs : Array[@virtual_dom.Attribute[@helpers.Never]]
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) enum Method {
+  Linear
+  Monotone
+  Stepped
+}
+
+pub(all) struct Pattern {
+  color : String
+  width : Double
+  spacing : Double
+  rotate : Double
+}
+
+pub(all) struct Rect {
+  x1 : Double?
+  x2 : Double?
+  y1 : Double?
+  y2 : Double?
+  color : String
+  border : String
+  border_width : Double
+  opacity : Double
+  hide_overflow : Bool
+  attrs : Array[@virtual_dom.Attribute[@helpers.Never]]
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Rectangle {
+  top : Double
+  left : Double
+  width : Double
+  height : Double
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) enum Shape {
+  Circle
+  Triangle
+  Square
+  Diamond
+  Cross
+  Plus
+}
+
+pub(all) struct Tick {
+  color : String
+  width : Double
+  length : Double
+  attrs : Array[@virtual_dom.Attribute[@helpers.Never]]
+}
+
+pub(all) enum TickType {
+  Floats
+  Ints
+  Times(@time.Zone)
+}
+
+pub(all) struct Tooltip {
+  direction : Direction?
+  focal : ((@coordinates.Position) -> @coordinates.Position)?
+  height : Double
+  width : Double
+  offset : Double
+  arrow : Bool
+  border : String
+  background : String
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Viewport {
+  width : Int32
+  height : Int32
+}
+
+// Type aliases
+pub using @coordinates {type Axis}
+
+pub using @virtual_dom {type Node as Html}
+
+pub using @coordinates {type Plane}
+
+pub using @coordinates {type Point}
+
+pub using @coordinates {type Position}
+
+pub using @virtual_dom {type Node as Svg}
+
+// Traits

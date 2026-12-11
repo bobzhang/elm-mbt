@@ -1,0 +1,658 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/charts/attributes"
+
+import {
+  "elm-mbt/charts/internal/config",
+  "elm-mbt/charts/internal/coordinates",
+  "elm-mbt/charts/internal/events",
+  "elm-mbt/charts/internal/helpers",
+  "elm-mbt/charts/internal/svg",
+  "elm-mbt/intervals/time",
+  "elm-mbt/virtual_dom",
+}
+
+// Values
+pub fn[C : HasAnchor] align_left(C) -> C
+
+pub fn[C : HasAnchor] align_middle(C) -> C
+
+pub fn[C : HasAnchor] align_right(C) -> C
+
+pub fn[C : HasAmount] amount(Int32) -> (C) -> C
+
+pub fn[C : HasAttrs] attrs(Array[@virtual_dom.Attribute[@helpers.Never]]) -> (C) -> C
+
+pub fn[C : HasBackground] background(String) -> (C) -> C
+
+pub fn[Data] bin_margin(Double) -> (@config.Bars[Data]) -> @config.Bars[Data]
+
+pub let blue : String
+
+pub fn[C : HasBorder] border(String) -> (C) -> C
+
+pub fn border_opacity(Double) -> (@svg.Dot) -> @svg.Dot
+
+pub fn[C : HasBorderWidth] border_width(Double) -> (C) -> C
+
+pub fn bottom(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn bottom_center(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn bottom_left(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn bottom_right(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn break_(@svg.Line) -> @svg.Line
+
+pub let brown : String
+
+pub fn center(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn center_at(Double) -> (@coordinates.Axis) -> @coordinates.Axis
+
+pub fn circle(@svg.Dot) -> @svg.Dot
+
+pub fn[C : HasColor] color(String) -> (C) -> C
+
+pub fn column(@svg.Legends) -> @svg.Legends
+
+pub fn cross(@svg.Dot) -> @svg.Dot
+
+pub let dark_blue : String
+
+pub let dark_gray : String
+
+pub let dark_yellow : String
+
+pub fn[C : HasDashed] dashed(Array[Double]) -> (C) -> C
+
+pub fn diamond(@svg.Dot) -> @svg.Dot
+
+pub fn[C : HasDomain] domain(Array[(@coordinates.Axis) -> @coordinates.Axis]) -> (C) -> C
+
+pub fn dot_grid(@config.Grid) -> @config.Grid
+
+pub fn[C : HasDesign + HasOpacity] dotted(Array[(@svg.Pattern) -> @svg.Pattern]) -> (C) -> C
+
+pub fn[C : HasEllipsis] ellipsis(Double, Double) -> (C) -> C
+
+pub fn[Data, Msg] events(Array[@events.Event[Data, Msg]]) -> (@config.Container[Data, Msg]) -> @config.Container[Data, Msg]
+
+pub fn exactly(Double, Double, Double) -> Double
+
+pub fn[C : HasFlip] flip(C) -> C
+
+pub fn focal((@coordinates.Position) -> @coordinates.Position) -> (@svg.Tooltip) -> @svg.Tooltip
+
+pub fn[C : HasFontSize] font_size(Int32) -> (C) -> C
+
+pub fn format((Double) -> String) -> (@config.Labels) -> @config.Labels
+
+pub fn[A] format_item((A) -> String) -> (@config.ItemLabel[A]) -> @config.ItemLabel[A]
+
+pub fn[C : HasDesign + HasOpacity] gradient(Array[String]) -> (C) -> C
+
+pub let gray : String
+
+pub let green : String
+
+pub fn[C : HasHeight] height(Double) -> (C) -> C
+
+pub fn[C : HasHideOverflow] hide_overflow(C) -> C
+
+pub fn highest(Double, (Double, Double, Double) -> Double) -> (@coordinates.Axis) -> @coordinates.Axis
+
+pub fn[C : HasHighlight] highlight(Double) -> (C) -> C
+
+pub fn[C : HasHighlightColor] highlight_color(String) -> (C) -> C
+
+pub fn[C : HasHighlightWidth] highlight_width(Double) -> (C) -> C
+
+pub fn[C : HasHtmlAttrs] html_attrs(Array[@virtual_dom.Attribute[@helpers.Never]]) -> (C) -> C
+
+pub fn[C : HasGenerate] ints(C) -> C
+
+pub let label_gray : String
+
+pub fn left(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn left_center(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn[C : HasLength] length(Double) -> (C) -> C
+
+pub fn less(Double, Double, Double) -> Double
+
+pub fn like_data(@coordinates.Axis) -> @coordinates.Axis
+
+pub fn[C : HasLimits] limits(Array[(@coordinates.Axis) -> @coordinates.Axis]) -> (C) -> C
+
+pub fn linear(@svg.Interpolation) -> @svg.Interpolation
+
+pub fn lowest(Double, (Double, Double, Double) -> Double) -> (@coordinates.Axis) -> @coordinates.Axis
+
+pub let magenta : String
+
+pub fn[Data, Msg] margin(top? : Double, bottom? : Double, left? : Double, right? : Double) -> (@config.Container[Data, Msg]) -> @config.Container[Data, Msg]
+
+pub fn max(@coordinates.Axis) -> Double
+
+pub fn middle(@coordinates.Axis) -> Double
+
+pub fn min(@coordinates.Axis) -> Double
+
+pub let mint : String
+
+pub fn monotone(@svg.Interpolation) -> @svg.Interpolation
+
+pub fn more(Double, Double, Double) -> Double
+
+pub fn move_(Double) -> (@coordinates.Axis) -> @coordinates.Axis
+
+pub fn[C : HasYOff] move_down(Double) -> (C) -> C
+
+pub fn[C : HasXOff] move_left(Double) -> (C) -> C
+
+pub fn[C : HasXOff] move_right(Double) -> (C) -> C
+
+pub fn[C : HasYOff] move_up(Double) -> (C) -> C
+
+pub fn[C : HasArrow] no_arrow(C) -> C
+
+pub fn[C] no_change(C) -> C
+
+pub fn[C : HasGrid] no_grid(C) -> C
+
+pub fn offset(Double) -> (@svg.Tooltip) -> @svg.Tooltip
+
+pub fn on_bottom(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn on_left(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn on_left_or_right(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn on_right(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn on_top(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn on_top_or_bottom(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn[C : HasOpacity] opacity(Double) -> (C) -> C
+
+pub fn or_higher(Double, Double, Double) -> Double
+
+pub fn or_lower(Double, Double, Double) -> Double
+
+pub let orange : String
+
+pub fn pad(Double, Double) -> (@coordinates.Axis) -> @coordinates.Axis
+
+pub fn[Data, Msg] padding(top? : Double, bottom? : Double, left? : Double, right? : Double) -> (@config.Container[Data, Msg]) -> @config.Container[Data, Msg]
+
+pub fn percent(Double) -> (@coordinates.Axis) -> Double
+
+pub let pink : String
+
+pub fn[C : HasPinned] pinned((@coordinates.Axis) -> Double) -> (C) -> C
+
+pub fn plus(@svg.Dot) -> @svg.Dot
+
+pub fn[A] position((@coordinates.Plane, A) -> @coordinates.Point) -> (@config.ItemLabel[A]) -> @config.ItemLabel[A]
+
+pub let purple : String
+
+pub fn[C : HasRange] range(Array[(@coordinates.Axis) -> @coordinates.Axis]) -> (C) -> C
+
+pub let red : String
+
+pub fn right(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn right_center(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn[C : HasRotate] rotate(Double) -> (C) -> C
+
+pub fn[C : HasRoundBottom] round_bottom(Double) -> (C) -> C
+
+pub fn[C : HasRoundTop] round_top(Double) -> (C) -> C
+
+pub fn row(@svg.Legends) -> @svg.Legends
+
+pub fn size(Double) -> (@svg.Dot) -> @svg.Dot
+
+pub fn[C : HasSpacing] spacing(Double) -> (C) -> C
+
+pub fn square(@svg.Dot) -> @svg.Dot
+
+pub fn stepped(@svg.Interpolation) -> @svg.Interpolation
+
+pub fn[C : HasDesign + HasOpacity] striped(Array[(@svg.Pattern) -> @svg.Pattern]) -> (C) -> C
+
+pub fn tick_direction(Double) -> (@svg.Line) -> @svg.Line
+
+pub fn tick_length(Double) -> (@svg.Line) -> @svg.Line
+
+pub fn[C : HasGenerate] times(@time.Zone) -> (C) -> C
+
+pub fn title(String) -> (@svg.Legend) -> @svg.Legend
+
+pub fn top(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn top_center(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn top_left(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn top_right(@svg.Tooltip) -> @svg.Tooltip
+
+pub fn triangle(@svg.Dot) -> @svg.Dot
+
+pub let turquoise : String
+
+pub fn[Data] ungroup(@config.Bars[Data]) -> @config.Bars[Data]
+
+pub fn[C : HasUppercase] uppercase(C) -> C
+
+pub fn[Data, Msg] viewport(width~ : Int32, height~ : Int32) -> (@config.Container[Data, Msg]) -> @config.Container[Data, Msg]
+
+pub fn[C : HasWidth] width(Double) -> (C) -> C
+
+pub fn window(Double, Double) -> (@coordinates.Axis) -> @coordinates.Axis
+
+pub fn[C : HasGrid] with_grid(C) -> C
+
+pub fn[C : HasX] x(Double) -> (C) -> C
+
+pub fn[C : HasX1] x1(Double) -> (C) -> C
+
+pub fn[Data] x1_by((Data) -> Double) -> (@config.Bars[Data]) -> @config.Bars[Data]
+
+pub fn[C : HasX2] x2(Double) -> (C) -> C
+
+pub fn[Data] x2_by((Data) -> Double) -> (@config.Bars[Data]) -> @config.Bars[Data]
+
+pub fn x2_svg(Double) -> (@svg.Line) -> @svg.Line
+
+pub fn[C : HasY] y(Double) -> (C) -> C
+
+pub fn[C : HasY1] y1(Double) -> (C) -> C
+
+pub fn[C : HasY2] y2(Double) -> (C) -> C
+
+pub fn y2_svg(Double) -> (@svg.Line) -> @svg.Line
+
+pub let yellow : String
+
+pub fn zero(@coordinates.Axis) -> Double
+
+pub fn zoom(Double) -> (@coordinates.Axis) -> @coordinates.Axis
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+pub using @svg {type Anchor}
+
+pub type Attribute[C] = (C) -> C
+
+pub using @coordinates {type Axis}
+
+pub using @config {type Box}
+
+pub using @svg {type Design}
+
+pub using @svg {type Ellipsis}
+
+pub using @helpers {type Never}
+
+pub using @svg {type Pattern}
+
+pub using @coordinates {type Plane}
+
+pub using @coordinates {type Point}
+
+pub using @coordinates {type Position}
+
+// Traits
+pub(open) trait HasAmount {
+  fn set_amount(Self, Int32) -> Self
+}
+pub impl HasAmount for @config.Labels
+pub impl HasAmount for @config.Ticks
+
+pub(open) trait HasAnchor {
+  fn set_anchor(Self, @svg.Anchor?) -> Self
+}
+pub impl[A] HasAnchor for @config.ItemLabel[A]
+pub impl HasAnchor for @config.LabelConfig
+pub impl HasAnchor for @config.Labels
+pub impl HasAnchor for @svg.Label
+pub impl HasAnchor for @svg.Legends
+
+pub(open) trait HasArrow {
+  fn set_arrow(Self, Bool) -> Self
+}
+pub impl HasArrow for @config.AxisConfig
+pub impl HasArrow for @svg.Tooltip
+
+pub(open) trait HasAttrs {
+  fn set_attrs(Self, Array[@virtual_dom.Attribute[@helpers.Never]]) -> Self
+}
+pub impl HasAttrs for @config.AxisConfig
+pub impl[Data, Msg] HasAttrs for @config.Container[Data, Msg]
+pub impl[A] HasAttrs for @config.ItemLabel[A]
+pub impl HasAttrs for @config.LabelConfig
+pub impl HasAttrs for @config.Labels
+pub impl HasAttrs for @svg.Arrow
+pub impl HasAttrs for @svg.Bar
+pub impl HasAttrs for @svg.Interpolation
+pub impl HasAttrs for @svg.Label
+pub impl HasAttrs for @svg.Line
+pub impl HasAttrs for @svg.Rect
+pub impl HasAttrs for @svg.Tick
+
+pub(open) trait HasBackground {
+  fn set_background(Self, String) -> Self
+}
+pub impl HasBackground for @svg.Legends
+pub impl HasBackground for @svg.Tooltip
+
+pub(open) trait HasBorder {
+  fn set_border(Self, String) -> Self
+}
+pub impl[A] HasBorder for @config.ItemLabel[A]
+pub impl HasBorder for @config.LabelConfig
+pub impl HasBorder for @svg.Bar
+pub impl HasBorder for @svg.Dot
+pub impl HasBorder for @svg.Label
+pub impl HasBorder for @svg.Legends
+pub impl HasBorder for @svg.Rect
+pub impl HasBorder for @svg.Tooltip
+
+pub(open) trait HasBorderWidth {
+  fn set_border_width(Self, Double) -> Self
+}
+pub impl[A] HasBorderWidth for @config.ItemLabel[A]
+pub impl HasBorderWidth for @config.LabelConfig
+pub impl HasBorderWidth for @svg.Bar
+pub impl HasBorderWidth for @svg.Dot
+pub impl HasBorderWidth for @svg.Label
+pub impl HasBorderWidth for @svg.Legends
+pub impl HasBorderWidth for @svg.Rect
+
+pub(open) trait HasColor {
+  fn set_color(Self, String) -> Self
+}
+pub impl HasColor for @config.AxisConfig
+pub impl HasColor for @config.Grid
+pub impl[A] HasColor for @config.ItemLabel[A]
+pub impl HasColor for @config.LabelConfig
+pub impl HasColor for @config.Labels
+pub impl HasColor for @config.TickConfig
+pub impl HasColor for @config.Ticks
+pub impl HasColor for @svg.Arrow
+pub impl HasColor for @svg.Bar
+pub impl HasColor for @svg.Dot
+pub impl HasColor for @svg.Interpolation
+pub impl HasColor for @svg.Label
+pub impl HasColor for @svg.Legend
+pub impl HasColor for @svg.Line
+pub impl HasColor for @svg.Pattern
+pub impl HasColor for @svg.Rect
+pub impl HasColor for @svg.Tick
+
+pub(open) trait HasDashed {
+  fn set_dashed(Self, Array[Double]) -> Self
+}
+pub impl HasDashed for @config.Grid
+pub impl HasDashed for @svg.Interpolation
+pub impl HasDashed for @svg.Line
+
+pub(open) trait HasDesign {
+  fn set_design(Self, @svg.Design?) -> Self
+}
+pub impl HasDesign for @svg.Bar
+pub impl HasDesign for @svg.Interpolation
+
+pub(open) trait HasDomain {
+  fn set_domain(Self, Array[(@coordinates.Axis) -> @coordinates.Axis]) -> Self
+}
+pub impl[Data, Msg] HasDomain for @config.Container[Data, Msg]
+pub impl HasDomain for @config.Scale
+
+pub(open) trait HasEllipsis {
+  fn set_ellipsis(Self, @svg.Ellipsis?) -> Self
+}
+pub impl[A] HasEllipsis for @config.ItemLabel[A]
+pub impl HasEllipsis for @config.LabelConfig
+pub impl HasEllipsis for @config.Labels
+pub impl HasEllipsis for @svg.Label
+
+pub(open) trait HasFlip {
+  fn set_flip(Self, Bool) -> Self
+}
+pub impl HasFlip for @config.LabelConfig
+pub impl HasFlip for @config.Labels
+pub impl HasFlip for @config.TickConfig
+pub impl HasFlip for @config.Ticks
+pub impl HasFlip for @svg.Line
+
+pub(open) trait HasFontSize {
+  fn set_font_size(Self, Int32?) -> Self
+}
+pub impl[A] HasFontSize for @config.ItemLabel[A]
+pub impl HasFontSize for @config.LabelConfig
+pub impl HasFontSize for @config.Labels
+pub impl HasFontSize for @svg.Label
+pub impl HasFontSize for @svg.Legend
+
+pub(open) trait HasGenerate {
+  fn set_generate(Self, @svg.TickType) -> Self
+}
+pub impl HasGenerate for @config.Labels
+pub impl HasGenerate for @config.Ticks
+
+pub(open) trait HasGrid {
+  fn set_grid(Self, Bool) -> Self
+}
+pub impl[Data] HasGrid for @config.Bars[Data]
+pub impl HasGrid for @config.LabelConfig
+pub impl HasGrid for @config.Labels
+pub impl HasGrid for @config.TickConfig
+pub impl HasGrid for @config.Ticks
+
+pub(open) trait HasHeight {
+  fn set_height(Self, Double) -> Self
+}
+pub impl[Data, Msg] HasHeight for @config.Container[Data, Msg]
+pub impl HasHeight for @config.Ticks
+pub impl HasHeight for @svg.Legend
+pub impl HasHeight for @svg.Tooltip
+
+pub(open) trait HasHideOverflow {
+  fn set_hide_overflow(Self, Bool) -> Self
+}
+pub impl[A] HasHideOverflow for @config.ItemLabel[A]
+pub impl HasHideOverflow for @config.LabelConfig
+pub impl HasHideOverflow for @config.Labels
+pub impl HasHideOverflow for @svg.Dot
+pub impl HasHideOverflow for @svg.Label
+pub impl HasHideOverflow for @svg.Line
+pub impl HasHideOverflow for @svg.Rect
+
+pub(open) trait HasHighlight {
+  fn set_highlight(Self, Double) -> Self
+}
+pub impl HasHighlight for @svg.Bar
+pub impl HasHighlight for @svg.Dot
+
+pub(open) trait HasHighlightColor {
+  fn set_highlight_color(Self, String) -> Self
+}
+pub impl HasHighlightColor for @svg.Bar
+pub impl HasHighlightColor for @svg.Dot
+
+pub(open) trait HasHighlightWidth {
+  fn set_highlight_width(Self, Double) -> Self
+}
+pub impl HasHighlightWidth for @svg.Bar
+pub impl HasHighlightWidth for @svg.Dot
+
+pub(open) trait HasHtmlAttrs {
+  fn set_html_attrs(Self, Array[@virtual_dom.Attribute[@helpers.Never]]) -> Self
+}
+pub impl[Data, Msg] HasHtmlAttrs for @config.Container[Data, Msg]
+pub impl HasHtmlAttrs for @svg.Legend
+pub impl HasHtmlAttrs for @svg.Legends
+
+pub(open) trait HasLength {
+  fn set_length(Self, Double) -> Self
+}
+pub impl HasLength for @config.TickConfig
+pub impl HasLength for @svg.Arrow
+pub impl HasLength for @svg.Tick
+
+pub(open) trait HasLimits {
+  fn set_limits(Self, Array[(@coordinates.Axis) -> @coordinates.Axis]) -> Self
+}
+pub impl HasLimits for @config.AxisConfig
+pub impl HasLimits for @config.Labels
+pub impl HasLimits for @config.Ticks
+
+pub(open) trait HasOpacity {
+  fn opacity(Self) -> Double
+  fn set_opacity(Self, Double) -> Self
+}
+pub impl HasOpacity for @svg.Bar
+pub impl HasOpacity for @svg.Dot
+pub impl HasOpacity for @svg.Interpolation
+pub impl HasOpacity for @svg.Line
+pub impl HasOpacity for @svg.Rect
+
+pub(open) trait HasPinned {
+  fn set_pinned(Self, (@coordinates.Axis) -> Double) -> Self
+}
+pub impl HasPinned for @config.AxisConfig
+pub impl HasPinned for @config.Labels
+pub impl HasPinned for @config.Ticks
+
+pub(open) trait HasRange {
+  fn set_range(Self, Array[(@coordinates.Axis) -> @coordinates.Axis]) -> Self
+}
+pub impl[Data, Msg] HasRange for @config.Container[Data, Msg]
+pub impl HasRange for @config.Scale
+
+pub(open) trait HasRotate {
+  fn rotate(Self) -> Double
+  fn set_rotate(Self, Double) -> Self
+}
+pub impl[A] HasRotate for @config.ItemLabel[A]
+pub impl HasRotate for @config.LabelConfig
+pub impl HasRotate for @config.Labels
+pub impl HasRotate for @svg.Arrow
+pub impl HasRotate for @svg.Label
+pub impl HasRotate for @svg.Pattern
+
+pub(open) trait HasRoundBottom {
+  fn set_round_bottom(Self, Double) -> Self
+}
+pub impl[Data] HasRoundBottom for @config.Bars[Data]
+pub impl HasRoundBottom for @svg.Bar
+
+pub(open) trait HasRoundTop {
+  fn set_round_top(Self, Double) -> Self
+}
+pub impl[Data] HasRoundTop for @config.Bars[Data]
+pub impl HasRoundTop for @svg.Bar
+
+pub(open) trait HasSpacing {
+  fn set_spacing(Self, Double) -> Self
+}
+pub impl[Data] HasSpacing for @config.Bars[Data]
+pub impl HasSpacing for @svg.Legend
+pub impl HasSpacing for @svg.Legends
+pub impl HasSpacing for @svg.Pattern
+
+pub(open) trait HasUppercase {
+  fn set_uppercase(Self, Bool) -> Self
+}
+pub impl[A] HasUppercase for @config.ItemLabel[A]
+pub impl HasUppercase for @config.LabelConfig
+pub impl HasUppercase for @config.Labels
+pub impl HasUppercase for @svg.Label
+
+pub(open) trait HasWidth {
+  fn set_width(Self, Double) -> Self
+}
+pub impl HasWidth for @config.AxisConfig
+pub impl[Data, Msg] HasWidth for @config.Container[Data, Msg]
+pub impl HasWidth for @config.Grid
+pub impl HasWidth for @config.TickConfig
+pub impl HasWidth for @config.Ticks
+pub impl HasWidth for @svg.Arrow
+pub impl HasWidth for @svg.Interpolation
+pub impl HasWidth for @svg.Legend
+pub impl HasWidth for @svg.Line
+pub impl HasWidth for @svg.Pattern
+pub impl HasWidth for @svg.Tick
+pub impl HasWidth for @svg.Tooltip
+
+pub(open) trait HasX {
+  fn set_x(Self, Double) -> Self
+}
+pub impl HasX for @config.LabelConfig
+pub impl HasX for @config.TickConfig
+
+pub(open) trait HasX1 {
+  fn set_x1(Self, Double?) -> Self
+}
+pub impl HasX1 for @svg.Line
+pub impl HasX1 for @svg.Rect
+
+pub(open) trait HasX2 {
+  fn set_x2(Self, Double?) -> Self
+}
+pub impl HasX2 for @svg.Line
+pub impl HasX2 for @svg.Rect
+
+pub(open) trait HasXOff {
+  fn x_off(Self) -> Double
+  fn set_x_off(Self, Double) -> Self
+}
+pub impl[A] HasXOff for @config.ItemLabel[A]
+pub impl HasXOff for @config.LabelConfig
+pub impl HasXOff for @config.Labels
+pub impl HasXOff for @svg.Arrow
+pub impl HasXOff for @svg.Label
+pub impl HasXOff for @svg.Legend
+pub impl HasXOff for @svg.Legends
+pub impl HasXOff for @svg.Line
+
+pub(open) trait HasY {
+  fn set_y(Self, Double) -> Self
+}
+pub impl HasY for @config.LabelConfig
+pub impl HasY for @config.TickConfig
+
+pub(open) trait HasY1 {
+  fn set_y1(Self, Double?) -> Self
+}
+pub impl HasY1 for @svg.Line
+pub impl HasY1 for @svg.Rect
+
+pub(open) trait HasY2 {
+  fn set_y2(Self, Double?) -> Self
+}
+pub impl HasY2 for @svg.Line
+pub impl HasY2 for @svg.Rect
+
+pub(open) trait HasYOff {
+  fn y_off(Self) -> Double
+  fn set_y_off(Self, Double) -> Self
+}
+pub impl[A] HasYOff for @config.ItemLabel[A]
+pub impl HasYOff for @config.LabelConfig
+pub impl HasYOff for @config.Labels
+pub impl HasYOff for @svg.Arrow
+pub impl HasYOff for @svg.Label
+pub impl HasYOff for @svg.Legend
+pub impl HasYOff for @svg.Legends
+pub impl HasYOff for @svg.Line

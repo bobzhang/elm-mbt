@@ -3,6 +3,7 @@ members = [
   "./html",
   "./svg",
   "./intervals",
+  "./charts",
   "./examples",
   "./.repos/rabbita/rabbita",
 ]

@@ -1,0 +1,115 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/charts/internal/coordinates"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn bottom(Position) -> Point
+
+pub fn bottom_left(Position) -> Point
+
+pub fn bottom_right(Position) -> Point
+
+pub fn center(Position) -> Point
+
+pub fn convert_point(Plane, Plane, Point) -> Point
+
+pub fn convert_pos(Plane, Plane, Position) -> Position
+
+pub fn convert_x(Plane, Plane, Double) -> Double
+
+pub fn convert_y(Plane, Plane, Double) -> Double
+
+pub fn[A] fold_position((A) -> Position, Array[A]) -> Position
+
+pub fn[A] from_props(Array[(A) -> Double?], Array[(A) -> Double?], Array[A]) -> Position
+
+pub fn inner_height(Plane) -> Double
+
+pub fn inner_length(Axis) -> Double
+
+pub fn inner_width(Plane) -> Double
+
+pub fn left(Position) -> Point
+
+pub fn point_to_position(Point) -> Position
+
+pub fn range(Axis) -> Double
+
+pub fn right(Position) -> Point
+
+pub fn scale_cartesian(Axis, Double) -> Double
+
+pub fn scale_cartesian_x(Plane, Double) -> Double
+
+pub fn scale_cartesian_y(Plane, Double) -> Double
+
+pub fn scale_radius(Plane, Plane, Double) -> Double
+
+pub fn scale_svg_x(Plane, Double) -> Double
+
+pub fn scale_svg_y(Plane, Double) -> Double
+
+pub fn to_cartesian_x(Plane, Double) -> Double
+
+pub fn to_cartesian_y(Plane, Double) -> Double
+
+pub fn to_id(Plane) -> String
+
+pub fn to_svg_x(Plane, Double) -> Double
+
+pub fn to_svg_y(Plane, Double) -> Double
+
+pub fn top(Position) -> Point
+
+pub fn top_left(Position) -> Point
+
+pub fn top_right(Position) -> Point
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub(all) struct Axis {
+  length : Double
+  margin_min : Double
+  margin_max : Double
+  data_min : Double
+  data_max : Double
+  min : Double
+  max : Double
+  flip : Bool
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Limit {
+  min : Double
+  max : Double
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Plane {
+  x : Axis
+  y : Axis
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Point {
+  x : Double
+  y : Double
+}
+
+#alias(Limits)
+#derive(Eq, @debug.Debug)
+pub(all) struct Position {
+  x1 : Double
+  x2 : Double
+  y1 : Double
+  y2 : Double
+}
+
+// Type aliases
+
+// Traits

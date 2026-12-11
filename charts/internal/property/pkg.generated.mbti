@@ -1,0 +1,50 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/charts/internal/property"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn[Data, Inter, Deco] name(Property[Data, Inter, Deco], String) -> Property[Data, Inter, Deco]
+
+pub fn[Data, Inter, Deco] not_stacked((Data) -> Double?, Array[(Inter) -> Inter], Array[(Deco) -> Deco]) -> Property[Data, Inter, Deco]
+
+pub fn[Data, Inter, Deco] stacked(Array[Property[Data, Inter, Deco]]) -> Property[Data, Inter, Deco]
+
+pub fn[Data, Inter, Deco] to_configs(Property[Data, Inter, Deco]) -> Array[Config[Data, Inter, Deco]]
+
+pub fn[Data, Inter, Deco] tooltip_text(Property[Data, Inter, Deco], (Double?) -> String) -> Property[Data, Inter, Deco]
+
+pub fn[Data, Inter, Deco] variation(Property[Data, Inter, Deco], (Identification, Data) -> Array[(Deco) -> Deco]) -> Property[Data, Inter, Deco]
+
+// Errors
+
+// Types and methods
+pub(all) struct Config[Data, Inter, Deco] {
+  to_y : (Data) -> Double?
+  to_y_sum : (Data) -> Double?
+  interpolation : Array[(Inter) -> Inter]
+  presentation : Array[(Deco) -> Deco]
+  variation : (Identification, Data) -> Array[(Deco) -> Deco]
+  tooltip_name : String?
+  tooltip_text : (Data) -> String
+}
+
+#derive(Eq, Hash, @debug.Debug)
+pub(all) struct Identification {
+  stack_index : Int32
+  series_index : Int32
+  absolute_index : Int32
+  data_index : Int32
+  element_index : Int32
+}
+
+pub(all) enum Property[Data, Inter, Deco] {
+  NotStacked(Config[Data, Inter, Deco])
+  Stacked(Array[Config[Data, Inter, Deco]])
+}
+
+// Type aliases
+
+// Traits

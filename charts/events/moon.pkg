@@ -1,0 +1,10 @@
+import {
+  "elm-mbt/charts/internal/helpers",
+  "elm-mbt/charts/internal/coordinates" @coord,
+  "elm-mbt/charts/internal/item" @i,
+  "elm-mbt/charts/internal/many" @m,
+  "elm-mbt/charts/internal/events" @ie,
+  "elm-mbt/charts/internal/config",
+}
+
+supported_targets = "js+native+wasm"
