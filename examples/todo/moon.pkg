@@ -1,0 +1,12 @@
+import {
+  "elm-mbt/html",
+  "elm-mbt/html/attributes" @ha,
+  "elm-mbt/html/events" @he,
+  "elm-mbt/html/keyed" @hk,
+  "moonbit-community/rabbita",
+  "moonbit-community/rabbita/cmd",
+}
+
+supported_targets = "js"
+
+pkgtype(kind: "executable")
