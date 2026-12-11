@@ -32,7 +32,8 @@ only adds API:
 - `@html.Attrs::on(event, (Event) -> Cmd)`: listen to any DOM event by name.
 - `@html.Attrs::property` is now public.
 
-Until this lands upstream, the patched fork is published as `bobzhang/rabbita`
+Upstream PR: https://github.com/moonbit-community/rabbita/pull/291. Until it
+lands, the patched fork is published as `bobzhang/rabbita`
 (branch `html-namespace-and-generic-events` of github.com/bobzhang/rabbita),
 and these modules depend on it instead of `moonbit-community/rabbita`.
 
