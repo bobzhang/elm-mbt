@@ -1,3 +1,4 @@
 [submodule ".repos/rabbita"]
 	path = .repos/rabbita
-	url = https://github.com/moonbit-community/rabbita.git
+	url = https://github.com/bobzhang/rabbita.git
+	branch = html-namespace-and-generic-events
