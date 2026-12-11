@@ -1,0 +1,19 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/examples/springs"
+
+// Values
+
+// Errors
+
+// Types and methods
+#derive(Eq)
+type Model
+
+type Msg
+
+#derive(Eq)
+type Rope
+
+// Type aliases
+
+// Traits

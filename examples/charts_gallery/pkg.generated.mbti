@@ -1,0 +1,39 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/examples/charts_gallery"
+
+// Values
+
+// Errors
+
+// Types and methods
+#derive(Eq)
+type City
+
+#derive(Eq)
+type Energy
+
+#derive(Eq)
+type HistBin
+
+type Model
+
+#derive(Eq)
+type Monthly
+
+type Msg
+
+#derive(Eq)
+type Quarter
+
+#derive(Eq)
+type Rate
+
+#derive(Eq)
+type Visit
+
+#derive(Eq)
+type Workday
+
+// Type aliases
+
+// Traits

@@ -3,7 +3,7 @@
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>elm-mbt: Elm's svg, html and elm-charts in MoonBit</title><link rel="stylesheet" href="style.css"></head>
 <body>
-<header class="top"><a class="home" href="index.html">elm-mbt</a><a href="charts_gallery.html">Charts gallery</a><a href="svg_demo.html">SVG shapes & events</a><a href="bezier.html">Bézier editor</a><a href="clock.html">Analog clock</a><a href="todo.html">Todo list</a><a href="https://github.com/bobzhang/elm-mbt">GitHub</a></header>
+<header class="top"><a class="home" href="index.html">elm-mbt</a><a href="charts_gallery.html">Charts gallery</a><a href="svg_demo.html">SVG shapes & events</a><a href="bezier.html">Bézier editor</a><a href="clock.html">Analog clock</a><a href="todo.html">Todo list</a><a href="springs.html">Animation</a><a href="https://github.com/bobzhang/elm-mbt">GitHub</a></header>
 <main>
 <h1 class="page">Elm's svg, html and elm-charts, in MoonBit</h1>
 <p class="lead">Idiomatic MoonBit ports of <code>elm/virtual-dom</code>, <code>elm/html</code>, <code>elm/svg</code>, <code>terezka/intervals</code> and <code>terezka/elm-charts</code>. Views are typed <code>Node[Msg]</code> trees; rabbita runs the Elm architecture and patches the DOM. Every demo below is compiled from MoonBit to JavaScript.</p>
@@ -12,6 +12,7 @@
 <a class="card" href="svg_demo.html"><h2>SVG shapes & events</h2><p>The Elm logo, clickable swatches, a crosshair following mousemove, and keyed + lazy bars.</p><div class="tags"><span>elm/svg</span><span>keyed</span><span>lazy</span></div></a>
 <a class="card" href="bezier.html"><h2>Bézier editor</h2><p>Drag the control points of a cubic curve. Pointer events are decoded from the live DOM event.</p><div class="tags"><span>elm/svg</span><span>decoders</span><span>stopPropagation</span></div></a>
 <a class="card" href="clock.html"><h2>Analog clock</h2><p>An SVG clock driven by a rabbita subscription, with local time from the intervals/time port.</p><div class="tags"><span>elm/svg</span><span>subscriptions</span><span>time</span></div></a>
+<a class="card" href="springs.html"><h2>Animation</h2><p>A spring rope stepped on every animation frame (drag and fling it), SMIL animations and CSS transitions side by side.</p><div class="tags"><span>on_animation_frame</span><span>SMIL</span><span>CSS transitions</span></div></a>
 <a class="card" href="todo.html"><h2>Todo list</h2><p>Inputs, form submission, checkboxes and a keyed list with the elm/html port.</p><div class="tags"><span>elm/html</span><span>forms</span><span>keyed</span></div></a>
 </div>
 </main>
