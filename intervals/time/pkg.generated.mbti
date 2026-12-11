@@ -1,0 +1,119 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/intervals/time"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn custom_zone(Int32) -> Zone
+
+pub fn days_in_month(Int32, Month) -> Int32
+
+pub fn format(Array[Token], Posix, zone? : Zone) -> String
+
+pub fn is_leap_year(Int32) -> Bool
+
+pub let utc : Zone
+
+// Errors
+
+// Types and methods
+#derive(Compare, Eq, Hash, @debug.Debug)
+pub(all) enum Interval {
+  Year
+  Quarter
+  Month
+  Week
+  Day
+  Hour
+  Minute
+  Second
+  Millisecond
+}
+
+#derive(Compare, Eq, Hash, @debug.Debug)
+pub(all) enum Month {
+  Jan
+  Feb
+  Mar
+  Apr
+  May
+  Jun
+  Jul
+  Aug
+  Sep
+  Oct
+  Nov
+  Dec
+}
+pub fn Month::from_int(Int32) -> Self
+pub fn Month::name(Self) -> String
+pub fn Month::to_int(Self) -> Int32
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Parts {
+  year : Int32
+  month : Month
+  day : Int32
+  hour : Int32
+  minute : Int32
+  second : Int32
+  millisecond : Int32
+}
+pub fn Parts::new(Int32, Month, Int32, hour? : Int32, minute? : Int32, second? : Int32, millisecond? : Int32) -> Self
+pub fn Parts::to_posix(Self, zone? : Zone) -> Posix
+
+#derive(Compare, Eq, Hash, @debug.Debug)
+pub(all) struct Posix(Int64)
+pub fn Posix::add(Self, Interval, Int32, zone? : Zone) -> Self
+pub fn Posix::ceiling(Self, Interval, zone? : Zone) -> Self
+pub fn Posix::day(Self, zone? : Zone) -> Int32
+pub fn Posix::floor(Self, Interval, zone? : Zone) -> Self
+pub fn Posix::from_millis(Int64) -> Self
+pub fn Posix::hour(Self, zone? : Zone) -> Int32
+pub fn Posix::millis(Self, zone? : Zone) -> Int32
+pub fn Posix::minute(Self, zone? : Zone) -> Int32
+pub fn Posix::month(Self, zone? : Zone) -> Month
+pub fn Posix::second(Self, zone? : Zone) -> Int32
+pub fn Posix::to_millis(Self) -> Int64
+pub fn Posix::to_parts(Self, zone? : Zone) -> Parts
+pub fn Posix::weekday(Self, zone? : Zone) -> Weekday
+pub fn Posix::year(Self, zone? : Zone) -> Int32
+
+#derive(Eq, @debug.Debug)
+pub(all) enum Token {
+  MonthNumber
+  MonthNameAbbreviated
+  DayOfMonthNumber
+  DayOfWeekNameFull
+  YearNumber
+  YearNumberLastTwo
+  HourMilitaryFixed
+  MinuteFixed
+  SecondFixed
+  MillisecondFixed
+  Text(String)
+}
+
+#derive(Compare, Eq, Hash, @debug.Debug)
+pub(all) enum Weekday {
+  Mon
+  Tue
+  Wed
+  Thu
+  Fri
+  Sat
+  Sun
+}
+pub fn Weekday::name(Self) -> String
+pub fn Weekday::to_int(Self) -> Int32
+
+#derive(Eq, Hash, @debug.Debug)
+pub(all) struct Zone {
+  offset_minutes : Int32
+}
+
+// Type aliases
+
+// Traits

@@ -1,0 +1,60 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "elm-mbt/intervals"
+
+import {
+  "elm-mbt/intervals/time",
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn around(Int32) -> Amount
+
+pub fn custom(Double, Double, Range) -> Array[Double]
+
+pub fn exactly(Int32) -> Amount
+
+pub fn floats(Amount, Range) -> Array[Double]
+
+pub fn ints(Amount, Range) -> Array[Int32]
+
+pub fn times(@time.Zone, Int32, Range) -> Array[Time]
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub(all) enum Amount {
+  Exactly(Int32)
+  Around(Int32)
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Range {
+  min : Double
+  max : Double
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Time {
+  timestamp : @time.Posix
+  zone : @time.Zone
+  is_first : Bool
+  unit : TimeUnit
+  multiple : Int32
+  change : TimeUnit?
+}
+
+#derive(Compare, Eq, Hash, @debug.Debug)
+pub(all) enum TimeUnit {
+  Millisecond
+  Second
+  Minute
+  Hour
+  Day
+  Month
+  Year
+}
+
+// Type aliases
+
+// Traits

@@ -2,6 +2,7 @@ members = [
   "./virtual_dom",
   "./html",
   "./svg",
+  "./intervals",
   "./examples",
   "./.repos/rabbita/rabbita",
 ]
