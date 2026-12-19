@@ -8,22 +8,22 @@
 ///|
 #cfg(target="js")
 #external
-type JsValue
+priv type JsValue
 
 ///|
 /// A dynamically typed value, usually a DOM event, read by event decoders
 /// (a lightweight stand-in for Elm's `Json.Decode.Value`).
 #cfg(target="js")
-pub struct Value {
-  priv raw : JsValue
+struct Value {
+  raw : JsValue
 }
 
 ///|
 /// A dynamically typed value, usually a DOM event, read by event decoders
 /// (a lightweight stand-in for Elm's `Json.Decode.Value`).
 #cfg(not(target="js"))
-pub struct Value {
-  priv json : Json
+struct Value {
+  json : Json
 }
 
 // ---------------------------------------------------------------------------

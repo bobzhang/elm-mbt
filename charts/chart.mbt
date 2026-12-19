@@ -154,8 +154,8 @@ priv struct PlaneConfig {
 
 ///|
 /// A chart element: series, bars, axes, labels, grid, tooltips, ...
-pub struct Element[Data, Msg] {
-  priv kind : ElementKind[Data, Msg]
+struct Element[Data, Msg] {
+  kind : ElementKind[Data, Msg]
 }
 
 ///|

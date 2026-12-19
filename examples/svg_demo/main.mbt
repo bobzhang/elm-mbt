@@ -6,15 +6,15 @@ using @svg {type Svg, svg, rect, circle, line, g, text_, text, polygon}
 ///|
 #derive(Eq)
 struct Model {
-  selected : Int
-  clicks : Int
+  selected : Int32
+  clicks : Int32
   pointer : (Double, Double)
-  bars : Array[Int]
+  bars : Array[Int32]
 }
 
 ///|
 enum Msg {
-  Select(Int)
+  Select(Int32)
   Moved(Double, Double)
   AddBar
   DropBar
@@ -23,17 +23,17 @@ enum Msg {
 ///|
 fn update(model : Model, msg : Msg) -> Model {
   match msg {
-    Select(i) => { ..model, selected: i, clicks: model.clicks + 1 }
-    Moved(x, y) => { ..model, pointer: (x, y) }
+    Select(i) => { ..model, selected: i, clicks: model.clicks + 1, }
+    Moved(x, y) => { ..model, pointer: (x, y), }
     AddBar => {
       let next = (model.bars.length() * 37 + 23) % 90 + 10
-      { ..model, bars: [..model.bars, next] }
+      { ..model, bars: [..model.bars, next], }
     }
     DropBar =>
       if model.bars.is_empty() {
         model
       } else {
-        { ..model, bars: model.bars[1:].to_owned() }
+        { ..model, bars: model.bars[1:].to_owned(), }
       }
   }
 }
@@ -42,7 +42,7 @@ fn update(model : Model, msg : Msg) -> Model {
 let colors : Array[String] = ["#F0AD00", "#7FD13B", "#60B5CC", "#5A6378"]
 
 ///|
-fn swatch(i : Int, selected : Int) -> Svg[Msg] {
+fn swatch(i : Int32, selected : Int32) -> Svg[Msg] {
   circle(attrs=[
     @sa.cx((40 + i * 60).to_string()),
     @sa.cy("40"),
@@ -57,7 +57,7 @@ fn swatch(i : Int, selected : Int) -> Svg[Msg] {
 
 ///|
 /// A bar is lazy: it is only rebuilt when its (index, height, color) changes.
-fn bar(index : Int, value : Int, color : String) -> Svg[Msg] {
+fn bar(index : Int32, value : Int32, color : String) -> Svg[Msg] {
   rect(attrs=[
     @sa.x((10 + index * 22).to_string()),
     @sa.y((100 - value).to_string()),
@@ -99,10 +99,7 @@ fn scene(model : Model) -> Svg[Msg] {
         "g",
         attrs=[@sa.transform("translate(0, 120)")],
         model.bars.mapi((i, v) => {
-          (
-            "bar-\{i}",
-            @lazy.lazy3(bar, i, v, colors[model.selected]),
-          )
+          ("bar-\{i}", @lazy.lazy3(bar, i, v, colors[model.selected]))
         }),
       ),
       line(attrs=[
@@ -121,11 +118,14 @@ fn scene(model : Model) -> Svg[Msg] {
         @sa.stroke("#e33"),
         @sa.pointer_events("none"),
       ]),
-      text_(attrs=[@sa.x("10"), @sa.y("234"), @sa.font_size("12"), @sa.id("status")], [
-        text(
-          "selected=\{model.selected} clicks=\{model.clicks} pointer=\{px.to_int()},\{py.to_int()}",
-        ),
-      ]),
+      text_(
+        attrs=[@sa.x("10"), @sa.y("234"), @sa.font_size("12"), @sa.id("status")],
+        [
+          text(
+            "selected=\{model.selected} clicks=\{model.clicks} pointer=\{px.to_int()},\{py.to_int()}",
+          ),
+        ],
+      ),
     ],
   )
 }
@@ -150,8 +150,14 @@ fn logo() -> Svg[Msg] {
       @sa.height("108.167"),
       @sa.transform("matrix(0.7071 0.7071 -0.7071 0.7071 186.4727 -127.2386)"),
     ]),
-    polygon(attrs=[@sa.fill("#60B5CC"), @sa.points("323.298,143.724 323.298,0 179.573,0")]),
-    polygon(attrs=[@sa.fill("#5A6378"), @sa.points("152.781,161.649 0,8.868 0,314.432")]),
+    polygon(attrs=[
+      @sa.fill("#60B5CC"),
+      @sa.points("323.298,143.724 323.298,0 179.573,0"),
+    ]),
+    polygon(attrs=[
+      @sa.fill("#5A6378"),
+      @sa.points("152.781,161.649 0,8.868 0,314.432"),
+    ]),
     polygon(attrs=[
       @sa.fill("#F0AD00"),
       @sa.points("255.522,246.655 323.298,314.432 323.298,178.879"),
@@ -165,7 +171,12 @@ fn logo() -> Svg[Msg] {
 
 ///|
 fn main {
-  let model = { selected: 0, clicks: 0, pointer: (0.0, 0.0), bars: [30, 60, 45] }
+  let model = {
+    selected: 0,
+    clicks: 0,
+    pointer: (0.0, 0.0),
+    bars: [30, 60, 45],
+  }
   @rabbita.elmish(
     model~,
     update=(model, msg, _emit) => (update(model, msg), @cmd.none),

@@ -224,9 +224,12 @@ test "style attribute and style declarations merge" {
     ],
     [],
   )
-  inspect(view.to_string(), content=(
-    #|<div style="color: red; margin: 0"></div>
-  ))
+  inspect(
+    view.to_string(),
+    content=(
+      #|<div style="color: red; margin: 0"></div>
+    ),
+  )
 }
 
 ///|
