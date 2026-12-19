@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "bobzhang/virtual_dom"
 
 import {
@@ -77,8 +77,6 @@ pub(all) enum Handler[Msg] {
 pub fn[A, B] Handler::map(Self[A], (A) -> B) -> Self[B]
 pub fn[Msg] Handler::run(Self[Msg], Value) -> EventResult[Msg]?
 
-type JsValue
-
 pub enum Node[Msg] {
   Text(String)
   Element(tag~ : String, namespace_uri~ : String?, attrs~ : Array[Attribute[Msg]], children~ : Array[Node[Msg]])
@@ -89,9 +87,7 @@ pub fn[A, B] Node::map(Self[A], (A) -> B) -> Self[B]
 pub fn[Msg] Node::to_rabbita(Self[Msg], @cmd.Emit[Msg]) -> @html.Html
 pub fn[Msg] Node::to_string(Self[Msg]) -> String
 
-pub struct Value {
-  // private fields
-}
+type Value
 pub fn Value::as_array(Self) -> Array[Self]?
 pub fn Value::as_bool(Self) -> Bool?
 pub fn Value::as_double(Self) -> Double?

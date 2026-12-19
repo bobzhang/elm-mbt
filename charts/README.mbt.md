@@ -33,9 +33,9 @@ struct Sale {
 ///|
 test "a line chart and a bar chart" {
   let sales : Array[Sale] = [
-    { month: 1, revenue: 4.2, costs: 3.1 },
-    { month: 2, revenue: 5.1, costs: 3.4 },
-    { month: 3, revenue: 4.8, costs: 4.0 },
+    { month: 1, revenue: 4.2, costs: 3.1, },
+    { month: 2, revenue: 5.1, costs: 3.4, },
+    { month: 3, revenue: 4.8, costs: 4.0, },
   ]
   let lines : @vd.Node[Unit] = @charts.chart(
     attrs=[@ca.width(300), @ca.height(200)],

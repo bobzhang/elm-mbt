@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "bobzhang/charts"
 
 import {
@@ -155,9 +155,7 @@ pub(all) struct Bin[Data] {
   data : Array[Data]
 }
 
-pub struct Element[Data, Msg] {
-  // private fields
-}
+type Element[Data, Msg]
 
 #derive(@debug.Debug)
 pub(all) struct TickValues {
