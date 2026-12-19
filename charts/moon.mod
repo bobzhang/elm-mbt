@@ -1,6 +1,6 @@
 name = "bobzhang/charts"
 
-version = "0.1.0"
+version = "0.1.1"
 
 readme = "README.mbt.md"
 
@@ -15,7 +15,7 @@ description = "Port of terezka/elm-charts: charts as SVG/HTML built on bobzhang/
 preferred_target = "js"
 
 import {
-  "bobzhang/virtual_dom@0.1.0",
+  "bobzhang/virtual_dom@0.1.1",
   "bobzhang/svg@0.1.0",
   "bobzhang/html@0.1.0",
   "bobzhang/intervals@0.1.0",
