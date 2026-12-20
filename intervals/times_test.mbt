@@ -9,7 +9,7 @@ fn ms(
   millisecond~ : Int32 = 0,
   zone~ : @time.Zone = @time.utc,
 ) -> Double {
-  @time.Parts::new(year, month, day, hour~, minute~, second~, millisecond~)
+  @time.Parts(year, month, day, hour~, minute~, second~, millisecond~)
   .to_posix(zone~)
   .to_millis()
   .to_double()

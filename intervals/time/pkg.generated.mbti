@@ -61,7 +61,7 @@ pub(all) struct Parts {
   second : Int32
   millisecond : Int32
 }
-pub fn Parts::new(Int32, Month, Int32, hour? : Int32, minute? : Int32, second? : Int32, millisecond? : Int32) -> Self
+pub fn Parts::Parts(Int32, Month, Int32, hour? : Int32, minute? : Int32, second? : Int32, millisecond? : Int32) -> Self
 pub fn Parts::to_posix(Self, zone? : Zone) -> Posix
 
 #derive(Compare, Eq, Hash, @debug.Debug)

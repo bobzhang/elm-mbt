@@ -10,7 +10,7 @@ fn p(
   second~ : Int32 = 0,
   millisecond~ : Int32 = 0,
 ) -> @time.Posix {
-  @time.Parts::new(year, month, day, hour~, minute~, second~, millisecond~).to_posix()
+  @time.Parts(year, month, day, hour~, minute~, second~, millisecond~).to_posix()
 }
 
 ///|

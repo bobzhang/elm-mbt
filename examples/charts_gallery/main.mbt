@@ -225,7 +225,7 @@ struct Visit {
 let day_ms : Double = 86400000.0
 
 ///|
-let start_ms : Double = @time.Parts::new(2024, @time.Month::Mar, 1)
+let start_ms : Double = @time.Parts(2024, @time.Month::Mar, 1)
   .to_posix(zone=@time.utc)
   .to_millis()
   .to_double()
