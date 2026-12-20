@@ -77,7 +77,7 @@ test "format: elm-charts formats" {
 test "format: names and padding edge cases" {
   let names = []
   for m in 1..<=12 {
-    let t = @time.Parts::new(2023, @time.Month::from_int(m), 1).to_posix()
+    let t = @time.Parts(2023, @time.Month::from_int(m), 1).to_posix()
     names.push(@time.format([MonthNameAbbreviated], t))
   }
   debug_inspect(
@@ -102,7 +102,7 @@ test "format: names and padding edge cases" {
   let days = []
   for d in 1..<=7 {
     // 2024-01-01 is a Monday
-    let t = @time.Parts::new(2024, Jan, d).to_posix()
+    let t = @time.Parts(2024, Jan, d).to_posix()
     days.push(@time.format([DayOfWeekNameFull], t))
   }
   debug_inspect(
@@ -119,7 +119,7 @@ test "format: names and padding edge cases" {
       #|]
     ),
   )
-  let t = @time.Parts::new(2005, Dec, 31, hour=23, minute=59, second=59).to_posix()
+  let t = @time.Parts(2005, Dec, 31, hour=23, minute=59, second=59).to_posix()
   assert_eq(
     @time.format(
       [
@@ -137,6 +137,6 @@ test "format: names and padding edge cases" {
     "05 12 235959000",
   )
   // Year 5: `String.right 2 "5"` is "5".
-  let y5 = @time.Parts::new(5, Mar, 1).to_posix()
+  let y5 = @time.Parts(5, Mar, 1).to_posix()
   assert_eq(@time.format([YearNumber, Text("|"), YearNumberLastTwo], y5), "5|5")
 }

@@ -19,7 +19,7 @@ pub(all) struct Parts {
 
 ///|
 /// Build `Parts` without naming every field; missing clock fields are zero.
-pub fn Parts::new(
+pub fn Parts::Parts(
   year : Int32,
   month : Month,
   day : Int32,

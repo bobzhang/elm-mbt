@@ -91,7 +91,7 @@ test "negative timestamps" {
   assert_eq(iso(t), "1-1-1 00:00:00.000")
   assert_eq(t.weekday(), Mon)
   // 1900 is not a leap year: 1900-02-28 is followed by 1900-03-01.
-  let feb28 = @time.Parts::new(1900, Feb, 28).to_posix()
+  let feb28 = @time.Parts(1900, Feb, 28).to_posix()
   assert_eq(iso(feb28.add(Day, 1)), "1900-3-1 00:00:00.000")
 }
 
@@ -135,13 +135,13 @@ test "parts round trip" {
 
 ///|
 test "parts are clamped" {
-  let t = @time.Parts::new(2023, Feb, 31, hour=25, minute=-3, second=99).to_posix()
+  let t = @time.Parts(2023, Feb, 31, hour=25, minute=-3, second=99).to_posix()
   assert_eq(iso(t), "2023-2-28 23:00:59.000")
 }
 
 ///|
 test "add" {
-  let t = @time.Parts::new(2024, Jan, 31, hour=10).to_posix()
+  let t = @time.Parts(2024, Jan, 31, hour=10).to_posix()
   assert_eq(iso(t.add(Month, 1)), "2024-2-29 10:00:00.000")
   assert_eq(iso(t.add(Month, 13)), "2025-2-28 10:00:00.000")
   assert_eq(iso(t.add(Month, -2)), "2023-11-30 10:00:00.000")
@@ -155,13 +155,13 @@ test "add" {
   assert_eq(iso(t.add(Millisecond, 1500)), "2024-1-31 10:00:01.500")
   // Month arithmetic happens in the given zone.
   let est = @time.custom_zone(-300)
-  let u = @time.Parts::new(2024, Mar, 1, hour=2).to_posix() // Feb 29 21:00 EST
+  let u = @time.Parts(2024, Mar, 1, hour=2).to_posix() // Feb 29 21:00 EST
   assert_eq(iso(u.add(Month, 1, zone=est), zone=est), "2024-3-29 21:00:00.000")
 }
 
 ///|
 test "floor and ceiling" {
-  let t = @time.Parts::new(
+  let t = @time.Parts(
     2024,
     Feb,
     29,
@@ -186,7 +186,7 @@ test "floor and ceiling" {
   assert_eq(iso(t.ceiling(Month)), "2024-3-1 00:00:00.000")
   assert_eq(iso(t.ceiling(Quarter)), "2024-4-1 00:00:00.000")
   assert_eq(iso(t.ceiling(Year)), "2025-1-1 00:00:00.000")
-  let start = @time.Parts::new(2024, Jan, 1).to_posix()
+  let start = @time.Parts(2024, Jan, 1).to_posix()
   assert_eq(start.ceiling(Year), start)
   assert_eq(start.ceiling(Week), start) // 2024-01-01 is a Monday
   // In a zone, days start at local midnight.
